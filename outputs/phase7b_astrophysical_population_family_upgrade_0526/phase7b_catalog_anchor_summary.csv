@@ -1,0 +1,5 @@
+source,url,role,quantity,value
+NANOGrav 15-year SMBHB population constraints,https://arxiv.org/abs/2306.16220,observational population-model comparison anchor,observed low-frequency GWB shape and SMBHB population-model motivation,used qualitatively for family selection
+IllustrisTNG public group catalog field specification,https://www.tng-project.org/data/docs/specifications/,host/BH mass catalog-field anchor,Subhalo stellar mass and BH mass fields,API subset attempted; literature proxy used when compact data are unavailable
+literature-calibrated proxy table,local fallback,compact host/BH distribution proxy,"log10_MBH_median, log10_MBH_p95, host_scatter_dex","8.7, 10.0, 0.35"
+phase7b_catalog_summary,,computed anchor,status,literature_proxy

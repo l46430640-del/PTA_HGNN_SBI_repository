@@ -1,0 +1,601 @@
+{
+  "summary": {
+    "n_realizations": 32,
+    "phi_eff_alignment_with_precision_axis": {
+      "median": 0.7289534103681585,
+      "mean": 0.7285707527841396,
+      "p16": 0.7128625511568205,
+      "p84": 0.7441757660670488
+    },
+    "phi_eff_alignment_with_covariance_major_axis": {
+      "median": 0.6845631469388369,
+      "mean": 0.6845626377548629,
+      "p16": 0.6679834504361705,
+      "p84": 0.7013035588168681
+    },
+    "m_eff_alignment_with_precision_axis": {
+      "median": 0.996747208352785,
+      "mean": 0.9966769151839651,
+      "p16": 0.9948025731323631,
+      "p84": 0.9981984230494286
+    },
+    "m_eff_alignment_with_covariance_major_axis": {
+      "median": 0.0805908933582008,
+      "mean": 0.07662312120995696,
+      "p16": 0.059996121961174036,
+      "p84": 0.10181700353909513
+    },
+    "phi_beta_condition_number": {
+      "median": 243.41179889790317,
+      "mean": 261.43865163444224,
+      "p16": 163.6780859956122,
+      "p84": 385.8044952121825
+    },
+    "phi_logm_condition_number": {
+      "median": 163.71392108552917,
+      "mean": 173.65353037057662,
+      "p16": 32.94744656081809,
+      "p84": 329.3832041423706
+    },
+    "interpretation": "The information-geometry check is supportive if alignments are high, and partial if they are moderate. It should not be used to claim a unique Fisher-derived basis unless the alignment is near unity."
+  },
+  "records": [
+    {
+      "sample_index": 4,
+      "phi_eff_alignment_with_precision_axis": 0.7380979505705473,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6746935714556337,
+      "m_eff_alignment_with_precision_axis": 0.9940514615716209,
+      "m_eff_alignment_with_covariance_major_axis": 0.10891139401974606,
+      "phi_beta_condition_number": 424.9450951540477,
+      "phi_logm_condition_number": 354.6863961873297,
+      "phi_precision_axis": [
+        0.0448336664290781,
+        -0.9989944656275761
+      ],
+      "mass_precision_axis": [
+        0.0728980490240592,
+        0.9973393978222689
+      ]
+    },
+    {
+      "sample_index": 115,
+      "phi_eff_alignment_with_precision_axis": 0.7079998575138603,
+      "phi_eff_alignment_with_covariance_major_axis": 0.7062125754759355,
+      "m_eff_alignment_with_precision_axis": 0.9948289458670012,
+      "m_eff_alignment_with_covariance_major_axis": 0.1015646024220608,
+      "phi_beta_condition_number": 298.5919836192818,
+      "phi_logm_condition_number": 334.4143750969017,
+      "phi_precision_axis": [
+        0.0012637992489095008,
+        -0.9999992014054104
+      ],
+      "mass_precision_axis": [
+        0.08026416956068798,
+        0.9967736268003549
+      ]
+    },
+    {
+      "sample_index": 157,
+      "phi_eff_alignment_with_precision_axis": 0.735124797787279,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6779318045926245,
+      "m_eff_alignment_with_precision_axis": 0.9979696131784936,
+      "m_eff_alignment_with_covariance_major_axis": 0.06369184541499724,
+      "phi_beta_condition_number": 177.14038566941412,
+      "phi_logm_condition_number": 40.85928546846958,
+      "phi_precision_axis": [
+        0.040441553324296275,
+        -0.9991819057432526
+      ],
+      "mass_precision_axis": [
+        0.2433572061679625,
+        0.9699367351565379
+      ]
+    },
+    {
+      "sample_index": 151,
+      "phi_eff_alignment_with_precision_axis": 0.7393275149791556,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6733459924843591,
+      "m_eff_alignment_with_precision_axis": 0.9965091312845564,
+      "m_eff_alignment_with_covariance_major_axis": 0.08348383835509045,
+      "phi_beta_condition_number": 309.7503395719927,
+      "phi_logm_condition_number": 206.6269742689815,
+      "phi_precision_axis": [
+        0.04665598198908337,
+        -0.998911016730036
+      ],
+      "mass_precision_axis": [
+        0.09835026713675359,
+        0.9951518602475349
+      ]
+    },
+    {
+      "sample_index": 135,
+      "phi_eff_alignment_with_precision_axis": 0.712941264389068,
+      "phi_eff_alignment_with_covariance_major_axis": 0.7012237542548863,
+      "m_eff_alignment_with_precision_axis": 0.9959628224344976,
+      "m_eff_alignment_with_covariance_major_axis": 0.08976667715978696,
+      "phi_beta_condition_number": 195.06714639561673,
+      "phi_logm_condition_number": 235.3655549776883,
+      "phi_precision_axis": [
+        0.008285530874502046,
+        -0.9999656743999404
+      ],
+      "mass_precision_axis": [
+        0.09207237198111569,
+        0.9957523177566654
+      ]
+    },
+    {
+      "sample_index": 228,
+      "phi_eff_alignment_with_precision_axis": 0.7168070923919538,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6972715341218176,
+      "m_eff_alignment_with_precision_axis": 0.9981911165211322,
+      "m_eff_alignment_with_covariance_major_axis": 0.060120669476441915,
+      "phi_beta_condition_number": 404.0670744356078,
+      "phi_logm_condition_number": 200.51849548889683,
+      "phi_precision_axis": [
+        0.013813725727078197,
+        -0.999904585938847
+      ],
+      "mass_precision_axis": [
+        0.12163176281042233,
+        0.9925752940082829
+      ]
+    },
+    {
+      "sample_index": 170,
+      "phi_eff_alignment_with_precision_axis": 0.7362166202794347,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6767459553069577,
+      "m_eff_alignment_with_precision_axis": 0.9999994404319974,
+      "m_eff_alignment_with_covariance_major_axis": 0.0010578920987425724,
+      "phi_beta_condition_number": 326.64501931688875,
+      "phi_logm_condition_number": 80.82858937795689,
+      "phi_precision_axis": [
+        0.04205211048371183,
+        -0.9991154187599477
+      ],
+      "mass_precision_axis": [
+        0.1800455327342166,
+        0.9836582771178477
+      ]
+    },
+    {
+      "sample_index": 116,
+      "phi_eff_alignment_with_precision_axis": 0.7141116024317734,
+      "phi_eff_alignment_with_covariance_major_axis": 0.7000318701832974,
+      "m_eff_alignment_with_precision_axis": 0.9979582094531976,
+      "m_eff_alignment_with_covariance_major_axis": 0.06387027622429774,
+      "phi_beta_condition_number": 81.25378239939536,
+      "phi_logm_condition_number": 13.982075544390595,
+      "phi_precision_axis": [
+        0.009955874150188298,
+        -0.9999504390568092
+      ],
+      "mass_precision_axis": [
+        0.24353062197130565,
+        0.9698932086380795
+      ]
+    },
+    {
+      "sample_index": 6,
+      "phi_eff_alignment_with_precision_axis": 0.7339649220883407,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6791873770498508,
+      "m_eff_alignment_with_precision_axis": 0.9942573822911598,
+      "m_eff_alignment_with_covariance_major_axis": 0.10701522209261005,
+      "phi_beta_condition_number": 482.1508008529836,
+      "phi_logm_condition_number": 395.64118139065044,
+      "phi_precision_axis": [
+        0.03873357355346783,
+        -0.9992495735699757
+      ],
+      "mass_precision_axis": [
+        0.07480016139673151,
+        0.9971985438492291
+      ]
+    },
+    {
+      "sample_index": 52,
+      "phi_eff_alignment_with_precision_axis": 0.7540389472673062,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6568297085272657,
+      "m_eff_alignment_with_precision_axis": 0.9966922831021081,
+      "m_eff_alignment_with_covariance_major_axis": 0.08126803064371141,
+      "phi_beta_condition_number": 163.73522918485327,
+      "phi_logm_condition_number": 16.293062109733988,
+      "phi_precision_axis": [
+        0.0687373119070647,
+        -0.9976347938758907
+      ],
+      "mass_precision_axis": [
+        0.2604115022194394,
+        0.9654977211323779
+      ]
+    },
+    {
+      "sample_index": 104,
+      "phi_eff_alignment_with_precision_axis": 0.7211731255633006,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6927548794236386,
+      "m_eff_alignment_with_precision_axis": 0.9998783245957864,
+      "m_eff_alignment_with_covariance_major_axis": 0.015599230863196423,
+      "phi_beta_condition_number": 414.9336415713068,
+      "phi_logm_condition_number": 26.945090739868995,
+      "phi_precision_axis": [
+        0.020094734554783424,
+        -0.9997980804358312
+      ],
+      "mass_precision_axis": [
+        0.19640533539217842,
+        0.9805227912850807
+      ]
+    },
+    {
+      "sample_index": 189,
+      "phi_eff_alignment_with_precision_axis": 0.7314616052221158,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6818826292595271,
+      "m_eff_alignment_with_precision_axis": 0.997874993204822,
+      "m_eff_alignment_with_covariance_major_axis": 0.0651574856518929,
+      "phi_beta_condition_number": 195.63633322233122,
+      "phi_logm_condition_number": 189.05779463463188,
+      "phi_precision_axis": [
+        0.03505763010743125,
+        -0.9993852923528795
+      ],
+      "mass_precision_axis": [
+        0.1166209734992307,
+        0.9931764941540309
+      ]
+    },
+    {
+      "sample_index": 84,
+      "phi_eff_alignment_with_precision_axis": 0.7370573789874498,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6758301710342259,
+      "m_eff_alignment_with_precision_axis": 0.9948252894174132,
+      "m_eff_alignment_with_covariance_major_axis": 0.10160041109936535,
+      "phi_beta_condition_number": 378.72843322845296,
+      "phi_logm_condition_number": 376.68856495901525,
+      "phi_precision_axis": [
+        0.04329417393684359,
+        -0.9990623676743742
+      ],
+      "mass_precision_axis": [
+        0.0802282907670457,
+        0.9967765152533432
+      ]
+    },
+    {
+      "sample_index": 153,
+      "phi_eff_alignment_with_precision_axis": 0.7440758405622364,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6680951605060476,
+      "m_eff_alignment_with_precision_axis": 0.9981576161581576,
+      "m_eff_alignment_with_covariance_major_axis": 0.060674321631678546,
+      "phi_beta_condition_number": 237.84336264519254,
+      "phi_logm_condition_number": 250.4964820224705,
+      "phi_precision_axis": [
+        0.05372645410689665,
+        -0.9985556910503788
+      ],
+      "mass_precision_axis": [
+        0.12108119759550907,
+        0.9926426061724519
+      ]
+    },
+    {
+      "sample_index": 138,
+      "phi_eff_alignment_with_precision_axis": 0.7027997976931055,
+      "phi_eff_alignment_with_covariance_major_axis": 0.711387689212099,
+      "m_eff_alignment_with_precision_axis": 0.9958451285127968,
+      "m_eff_alignment_with_covariance_major_axis": 0.0910630551723984,
+      "phi_beta_condition_number": 490.2934489613817,
+      "phi_logm_condition_number": 183.47617179827023,
+      "phi_precision_axis": [
+        -0.006072556329174741,
+        -0.999981561859832
+      ],
+      "mass_precision_axis": [
+        0.090776113926011,
+        0.9958713255940709
+      ]
+    },
+    {
+      "sample_index": 18,
+      "phi_eff_alignment_with_precision_axis": 0.7216383104588164,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6922702859997278,
+      "m_eff_alignment_with_precision_axis": 0.9983737797285426,
+      "m_eff_alignment_with_covariance_major_axis": 0.05700698159474498,
+      "phi_beta_condition_number": 171.10301482011263,
+      "phi_logm_condition_number": 112.71208898920001,
+      "phi_precision_axis": [
+        0.02076632924507391,
+        -0.9997843565337904
+      ],
+      "mass_precision_axis": [
+        0.12472705064974848,
+        0.992191091895213
+      ]
+    },
+    {
+      "sample_index": 122,
+      "phi_eff_alignment_with_precision_axis": 0.7286298748762358,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6849076619792199,
+      "m_eff_alignment_with_precision_axis": 0.9967204127994328,
+      "m_eff_alignment_with_covariance_major_axis": 0.08092230044263747,
+      "phi_beta_condition_number": 277.1692773299643,
+      "phi_logm_condition_number": 38.84661879379542,
+      "phi_precision_axis": [
+        0.030916273227961824,
+        -0.999521977772222
+      ],
+      "mass_precision_axis": [
+        0.2600765817819905,
+        0.9655879926804163
+      ]
+    },
+    {
+      "sample_index": 191,
+      "phi_eff_alignment_with_precision_axis": 0.7465739781825469,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6653024087591193,
+      "m_eff_alignment_with_precision_axis": 0.9992181541515269,
+      "m_eff_alignment_with_covariance_major_axis": 0.03953581179153379,
+      "phi_beta_condition_number": 275.473130015902,
+      "phi_logm_condition_number": 117.15228826854204,
+      "phi_precision_axis": [
+        0.05746767785697896,
+        -0.998347367403614
+      ],
+      "mass_precision_axis": [
+        0.14206227852666667,
+        0.9898577216043788
+      ]
+    },
+    {
+      "sample_index": 37,
+      "phi_eff_alignment_with_precision_axis": 0.766293051327389,
+      "phi_eff_alignment_with_covariance_major_axis": 0.642491213548761,
+      "m_eff_alignment_with_precision_axis": 0.9928880710848476,
+      "m_eff_alignment_with_covariance_major_axis": 0.11905157830709762,
+      "phi_beta_condition_number": 139.11552204892314,
+      "phi_logm_condition_number": 283.7257651860974,
+      "phi_precision_axis": [
+        0.08754111901662477,
+        -0.996160906922831
+      ],
+      "mass_precision_axis": [
+        0.06271483601596808,
+        0.9980314871503255
+      ]
+    },
+    {
+      "sample_index": 213,
+      "phi_eff_alignment_with_precision_axis": 0.7022877006161463,
+      "phi_eff_alignment_with_covariance_major_axis": 0.7118932402848661,
+      "m_eff_alignment_with_precision_axis": 0.99759826754663,
+      "m_eff_alignment_with_covariance_major_axis": 0.06926540686347639,
+      "phi_beta_condition_number": 124.79485515019029,
+      "phi_logm_condition_number": 143.9516703727881,
+      "phi_precision_axis": [
+        -0.006792142236708202,
+        -0.9999769331358781
+      ],
+      "mass_precision_axis": [
+        0.1125308563368236,
+        0.9936482306994269
+      ]
+    },
+    {
+      "sample_index": 25,
+      "phi_eff_alignment_with_precision_axis": 0.7405013700908326,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6720548496169044,
+      "m_eff_alignment_with_precision_axis": 0.9969626117164977,
+      "m_eff_alignment_with_covariance_major_axis": 0.07788164635791917,
+      "phi_beta_condition_number": 123.3024909859301,
+      "phi_logm_condition_number": 137.0600800560438,
+      "phi_precision_axis": [
+        0.04839899877573851,
+        -0.9988280817625755
+      ],
+      "mass_precision_axis": [
+        0.10394195851267038,
+        0.9945833646610778
+      ]
+    },
+    {
+      "sample_index": 167,
+      "phi_eff_alignment_with_precision_axis": 0.7292769458600813,
+      "phi_eff_alignment_with_covariance_major_axis": 0.684218631898454,
+      "m_eff_alignment_with_precision_axis": 0.994906479838902,
+      "m_eff_alignment_with_covariance_major_axis": 0.10080226373730199,
+      "phi_beta_condition_number": 385.04355441120646,
+      "phi_logm_condition_number": 329.1735720192651,
+      "phi_precision_axis": [
+        0.03186103935109918,
+        -0.9994923082102571
+      ],
+      "mass_precision_axis": [
+        0.08102794501626571,
+        0.9967118300323524
+      ]
+    },
+    {
+      "sample_index": 49,
+      "phi_eff_alignment_with_precision_axis": 0.7164502702337746,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6976381657291634,
+      "m_eff_alignment_with_precision_axis": 0.9981288673298989,
+      "m_eff_alignment_with_covariance_major_axis": 0.061145434847855895,
+      "phi_beta_condition_number": 169.15463113007849,
+      "phi_logm_condition_number": 92.55927987312363,
+      "phi_precision_axis": [
+        0.013302166663600623,
+        -0.9999115222668723
+      ],
+      "mass_precision_axis": [
+        0.12061266716125445,
+        0.9926996446661239
+      ]
+    },
+    {
+      "sample_index": 72,
+      "phi_eff_alignment_with_precision_axis": 0.7187588039452159,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6952595067679715,
+      "m_eff_alignment_with_precision_axis": 0.9995773083774951,
+      "m_eff_alignment_with_covariance_major_axis": 0.029072402322515553,
+      "phi_beta_condition_number": 164.34652505048197,
+      "phi_logm_condition_number": 47.05866576607798,
+      "phi_precision_axis": [
+        0.01661651238714739,
+        -0.9998619362272413
+      ],
+      "mass_precision_axis": [
+        0.2096012485492995,
+        0.9777869484742445
+      ]
+    },
+    {
+      "sample_index": 110,
+      "phi_eff_alignment_with_precision_axis": 0.7172759435372631,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6967892226654551,
+      "m_eff_alignment_with_precision_axis": 0.9938400153331877,
+      "m_eff_alignment_with_covariance_major_axis": 0.11082429301615024,
+      "phi_beta_condition_number": 294.2132574185133,
+      "phi_logm_condition_number": 400.39541783527875,
+      "phi_precision_axis": [
+        0.014486299252731497,
+        -0.9998950680616243
+      ],
+      "mass_precision_axis": [
+        0.07097848553212516,
+        0.9974778466670656
+      ]
+    },
+    {
+      "sample_index": 230,
+      "phi_eff_alignment_with_precision_axis": 0.7262916869305656,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6873866346500734,
+      "m_eff_alignment_with_precision_axis": 0.9964913941593444,
+      "m_eff_alignment_with_covariance_major_axis": 0.08369528879433057,
+      "phi_beta_condition_number": 357.418511890182,
+      "phi_logm_condition_number": 33.197544720024304,
+      "phi_precision_axis": [
+        0.027510026289953197,
+        -0.9996215276060866
+      ],
+      "mass_precision_axis": [
+        0.2627622529547772,
+        0.9648606108770996
+      ]
+    },
+    {
+      "sample_index": 223,
+      "phi_eff_alignment_with_precision_axis": 0.7491776968094219,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6623690652523938,
+      "m_eff_alignment_with_precision_axis": 0.9937031344362954,
+      "m_eff_alignment_with_covariance_major_axis": 0.11204499369218597,
+      "phi_beta_condition_number": 204.23529357695605,
+      "phi_logm_condition_number": 22.79707188165838,
+      "phi_precision_axis": [
+        0.06138297203949912,
+        -0.998114287415824
+      ],
+      "mass_precision_axis": [
+        0.2901383445928584,
+        0.9569847130424372
+      ]
+    },
+    {
+      "sample_index": 17,
+      "phi_eff_alignment_with_precision_axis": 0.7541550922456787,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6566963505608298,
+      "m_eff_alignment_with_precision_axis": 0.9967740039061371,
+      "m_eff_alignment_with_covariance_major_axis": 0.08025948627376414,
+      "phi_beta_condition_number": 176.70303234432703,
+      "phi_logm_condition_number": 13.464218144008145,
+      "phi_precision_axis": [
+        0.06891373713126471,
+        -0.9976226224553064
+      ],
+      "mass_precision_axis": [
+        0.2594344303498941,
+        0.9657607241698257
+      ]
+    },
+    {
+      "sample_index": 218,
+      "phi_eff_alignment_with_precision_axis": 0.7146776354856486,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6994539851460158,
+      "m_eff_alignment_with_precision_axis": 0.9953343172188903,
+      "m_eff_alignment_with_covariance_major_axis": 0.09648625273273705,
+      "phi_beta_condition_number": 162.30664945382657,
+      "phi_logm_condition_number": 262.1614727543983,
+      "phi_precision_axis": [
+        0.010764746389567238,
+        -0.999942058438972
+      ],
+      "mass_precision_axis": [
+        0.0853500758995226,
+        0.9963510247618285
+      ]
+    },
+    {
+      "sample_index": 185,
+      "phi_eff_alignment_with_precision_axis": 0.7052945764846421,
+      "phi_eff_alignment_with_covariance_major_axis": 0.708914353346968,
+      "m_eff_alignment_with_precision_axis": 0.9973291231525021,
+      "m_eff_alignment_with_covariance_major_axis": 0.07303848377301832,
+      "phi_beta_condition_number": 346.84610649810895,
+      "phi_logm_condition_number": 250.67127199071544,
+      "phi_precision_axis": [
+        -0.0025595687657326903,
+        -0.9999967242985017
+      ],
+      "mass_precision_axis": [
+        0.10877142044304426,
+        0.9940667875423675
+      ]
+    },
+    {
+      "sample_index": 92,
+      "phi_eff_alignment_with_precision_axis": 0.7408094006983986,
+      "phi_eff_alignment_with_covariance_major_axis": 0.6717152907570884,
+      "m_eff_alignment_with_precision_axis": 0.9950188866644615,
+      "m_eff_alignment_with_covariance_major_axis": 0.09968658475951411,
+      "phi_beta_condition_number": 248.98023515061382,
+      "phi_logm_condition_number": 225.654425951568,
+      "phi_precision_axis": [
+        0.04885691367954941,
+        -0.9988057879216105
+      ],
+      "mass_precision_axis": [
+        0.08214553406779485,
+        0.9966203445809828
+      ]
+    },
+    {
+      "sample_index": 254,
+      "phi_eff_alignment_with_precision_axis": 0.7109734335828811,
+      "phi_eff_alignment_with_covariance_major_axis": 0.7032188683044339,
+      "m_eff_alignment_with_precision_axis": 0.9977947004175474,
+      "m_eff_alignment_with_covariance_major_axis": 0.06637571708582264,
+      "phi_beta_condition_number": 165.04868879808654,
+      "phi_logm_condition_number": 140.4514251906108,
+      "phi_precision_axis": [
+        0.0054833056935438135,
+        -0.9999849665663335
+      ],
+      "mass_precision_axis": [
+        0.11540834286876668,
+        0.9933181335283703
+      ]
+    }
+  ],
+  "definitions": {
+    "phi_eff": "phi_eff = 0.707 * z(phi_star) -0.707 * z(beta)",
+    "m_eff": "m_eff = 0.181 * z(phi_star) + 0.983 * z(log10(M_BH_max / 1e10 M_sun))",
+    "phi_eff_vector_in_phi_beta_plane": [
+      0.7071067811865475,
+      -0.7071067811865475
+    ],
+    "m_eff_vector_in_phi_logm_plane": [
+      0.181,
+      0.983
+    ]
+  },
+  "claim_scope": "posterior covariance / precision geometry diagnostic; no retraining and no unique Fisher-basis claim"
+}

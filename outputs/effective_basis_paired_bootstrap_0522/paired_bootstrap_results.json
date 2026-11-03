@@ -1,0 +1,345 @@
+{
+  "metadata": {
+    "n": 256,
+    "bootstrap_replicates": 20000,
+    "seed": 20260523,
+    "posterior_sample_count": 256,
+    "raw_targets": [
+      "beta",
+      "phi_star",
+      "ell_M"
+    ],
+    "effective_targets": [
+      "beta",
+      "phi_eff",
+      "m_eff"
+    ],
+    "raw_best_plane": [
+      "beta",
+      "ell_M"
+    ],
+    "effective_best_plane": [
+      "phi_eff",
+      "m_eff"
+    ]
+  },
+  "metrics": [
+    {
+      "metric_id": "median_max_posterior_correlation",
+      "label": "median max posterior correlation",
+      "group": "primary_geometry",
+      "orientation": "lower_is_better",
+      "raw_full": 0.45535084529922,
+      "effective_full": 0.38287571927062003,
+      "raw_minus_effective_full": 0.07247512602859996,
+      "effective_win_full": 0.07247512602859996,
+      "effective_win_ci80": [
+        0.04456380220354772,
+        0.08760258193943891
+      ],
+      "effective_win_ci95": [
+        0.035423379392751864,
+        0.09582906443925981
+      ],
+      "raw_minus_effective_ci95": [
+        0.035423379392751864,
+        0.09582906443925981
+      ],
+      "p_effective_win": 1.0,
+      "decision": "strong_win",
+      "note": "Primary geometry diagnostic."
+    },
+    {
+      "metric_id": "median_log10_covariance_condition",
+      "label": "median $\\log_{10}$ covariance condition",
+      "group": "primary_geometry",
+      "orientation": "lower_is_better",
+      "raw_full": 5.677019795747357,
+      "effective_full": 1.2068796037023688,
+      "raw_minus_effective_full": 4.470140192044989,
+      "effective_win_full": 4.470140192044989,
+      "effective_win_ci80": [
+        4.430177916700959,
+        4.52822117010467
+      ],
+      "effective_win_ci95": [
+        4.401971558424176,
+        4.5580864923118645
+      ],
+      "raw_minus_effective_ci95": [
+        4.401971558424176,
+        4.5580864923118645
+      ],
+      "p_effective_win": 1.0,
+      "decision": "strong_win",
+      "note": "Primary geometry diagnostic; log scaling avoids extreme condition-number leverage."
+    },
+    {
+      "metric_id": "median_max_abs_z",
+      "label": "median max $|z|$",
+      "group": "secondary_calibration",
+      "orientation": "lower_is_better",
+      "raw_full": 1.135661090286574,
+      "effective_full": 1.1635761045530693,
+      "raw_minus_effective_full": -0.02791501426649523,
+      "effective_win_full": -0.02791501426649523,
+      "effective_win_ci80": [
+        -0.08272307319599981,
+        0.05354949806866349
+      ],
+      "effective_win_ci95": [
+        -0.11436303358948259,
+        0.09492227593378785
+      ],
+      "raw_minus_effective_ci95": [
+        -0.11436303358948259,
+        0.09492227593378785
+      ],
+      "p_effective_win": 0.39605,
+      "decision": "tie",
+      "note": "Secondary aggregate calibration diagnostic."
+    },
+    {
+      "metric_id": "any_target_gt2_fraction",
+      "label": "any target $|z|>2$",
+      "group": "secondary_calibration",
+      "orientation": "lower_is_better",
+      "raw_full": 0.12890625,
+      "effective_full": 0.09765625,
+      "raw_minus_effective_full": 0.03125,
+      "effective_win_full": 0.03125,
+      "effective_win_ci80": [
+        0.00390625,
+        0.05859375
+      ],
+      "effective_win_ci95": [
+        -0.01171875,
+        0.07421875
+      ],
+      "raw_minus_effective_ci95": [
+        -0.01171875,
+        0.07421875
+      ],
+      "p_effective_win": 0.9096,
+      "decision": "moderate_win",
+      "note": "Secondary aggregate tail-calibration diagnostic."
+    },
+    {
+      "metric_id": "mean_abs_coverage90_error",
+      "label": "mean 90% coverage error",
+      "group": "secondary_calibration",
+      "orientation": "lower_is_better",
+      "raw_full": 0.05937499999999999,
+      "effective_full": 0.03958333333333334,
+      "raw_minus_effective_full": 0.019791666666666652,
+      "effective_win_full": 0.019791666666666652,
+      "effective_win_ci80": [
+        0.004166666666666652,
+        0.030208333333333316
+      ],
+      "effective_win_ci95": [
+        -0.003645833333333355,
+        0.03671874999999999
+      ],
+      "raw_minus_effective_ci95": [
+        -0.003645833333333355,
+        0.03671874999999999
+      ],
+      "p_effective_win": 0.9478,
+      "decision": "moderate_win",
+      "note": "Secondary coverage calibration diagnostic."
+    },
+    {
+      "metric_id": "mean_cdf_at_truth_ks",
+      "label": "mean CDF-at-truth KS",
+      "group": "diagnostic_only",
+      "orientation": "lower_is_better",
+      "raw_full": 0.099609375,
+      "effective_full": 0.06966145833333333,
+      "raw_minus_effective_full": 0.02994791666666667,
+      "effective_win_full": 0.02994791666666667,
+      "effective_win_ci80": [
+        0.009114583333333329,
+        0.04557291666666666
+      ],
+      "effective_win_ci95": [
+        -0.0026041666666666574,
+        0.054687499999999986
+      ],
+      "raw_minus_effective_ci95": [
+        -0.0026041666666666574,
+        0.054687499999999986
+      ],
+      "p_effective_win": 0.9621,
+      "decision": "moderate_win",
+      "note": "Diagnostic-only posterior calibration shape metric."
+    },
+    {
+      "metric_id": "target1_nmae",
+      "label": "NMAE slot 1",
+      "group": "diagnostic_only",
+      "orientation": "lower_is_better",
+      "raw_full": 0.06454757978815612,
+      "effective_full": 0.08447074215466653,
+      "raw_minus_effective_full": -0.019923162366510414,
+      "effective_win_full": -0.019923162366510414,
+      "effective_win_ci80": [
+        -0.025102227047718962,
+        -0.014654964804895167
+      ],
+      "effective_win_ci95": [
+        -0.027992981892206874,
+        -0.012030569000540576
+      ],
+      "raw_minus_effective_ci95": [
+        -0.027992981892206874,
+        -0.012030569000540576
+      ],
+      "p_effective_win": 0.0,
+      "decision": "loss",
+      "note": "Diagnostic-only slot comparison: raw beta vs effective beta."
+    },
+    {
+      "metric_id": "target2_nmae",
+      "label": "NMAE slot 2",
+      "group": "diagnostic_only",
+      "orientation": "lower_is_better",
+      "raw_full": 0.2148096272970285,
+      "effective_full": 0.1541479754438146,
+      "raw_minus_effective_full": 0.0606616518532139,
+      "effective_win_full": 0.0606616518532139,
+      "effective_win_ci80": [
+        0.05260994757319925,
+        0.0688510583804267
+      ],
+      "effective_win_ci95": [
+        0.04820444169201687,
+        0.07323525117043209
+      ],
+      "raw_minus_effective_ci95": [
+        0.04820444169201687,
+        0.07323525117043209
+      ],
+      "p_effective_win": 1.0,
+      "decision": "strong_win",
+      "note": "Diagnostic-only slot comparison: raw phi_star vs effective phi_eff."
+    },
+    {
+      "metric_id": "target3_nmae",
+      "label": "NMAE slot 3",
+      "group": "diagnostic_only",
+      "orientation": "lower_is_better",
+      "raw_full": 0.10959211701142116,
+      "effective_full": 0.09040137710559308,
+      "raw_minus_effective_full": 0.019190739905828078,
+      "effective_win_full": 0.019190739905828078,
+      "effective_win_ci80": [
+        0.01342880596003641,
+        0.025010459153142463
+      ],
+      "effective_win_ci95": [
+        0.010412551546250782,
+        0.028044567571524095
+      ],
+      "raw_minus_effective_ci95": [
+        0.010412551546250782,
+        0.028044567571524095
+      ],
+      "p_effective_win": 1.0,
+      "decision": "strong_win",
+      "note": "Diagnostic-only slot comparison: raw ell_M vs effective m_eff."
+    },
+    {
+      "metric_id": "best_plane_separated_fraction",
+      "label": "best-plane separated fraction",
+      "group": "diagnostic_only",
+      "orientation": "higher_is_better",
+      "raw_full": 0.33203125,
+      "effective_full": 0.265625,
+      "raw_minus_effective_full": 0.06640625,
+      "effective_win_full": -0.06640625,
+      "effective_win_ci80": [
+        -0.10546875,
+        -0.02734375
+      ],
+      "effective_win_ci95": [
+        -0.12890625,
+        -0.00390625
+      ],
+      "raw_minus_effective_ci95": [
+        0.00390625,
+        0.12890625
+      ],
+      "p_effective_win": 0.01475,
+      "decision": "loss",
+      "note": "Diagnostic-only local separation metric; raw plane beta-ell_M vs effective plane phi_eff-m_eff."
+    }
+  ],
+  "selection": {
+    "metadata": {
+      "n": 256,
+      "bootstrap_replicates": 20000,
+      "seed": 20260523,
+      "posterior_sample_count": 256,
+      "raw_targets": [
+        "beta",
+        "phi_star",
+        "ell_M"
+      ],
+      "effective_targets": [
+        "beta",
+        "phi_eff",
+        "m_eff"
+      ],
+      "raw_best_plane": [
+        "beta",
+        "ell_M"
+      ],
+      "effective_best_plane": [
+        "phi_eff",
+        "m_eff"
+      ]
+    },
+    "decision_rules": {
+      "strong_win": "effective-win 95% CI excludes zero and P(win)>=0.975",
+      "moderate_win": "point effective win with 80% CI excluding zero or P(win)>=0.90",
+      "tie": "no preference between estimators",
+      "loss": "not used to support the effective-basis claim"
+    },
+    "selected_metric_ids": [
+      "median_max_posterior_correlation",
+      "median_log10_covariance_condition",
+      "any_target_gt2_fraction",
+      "mean_abs_coverage90_error"
+    ],
+    "primary_geometry_decisions": {
+      "median_max_posterior_correlation": "strong_win",
+      "median_log10_covariance_condition": "strong_win"
+    },
+    "all_metric_decisions": {
+      "median_max_posterior_correlation": "strong_win",
+      "median_log10_covariance_condition": "strong_win",
+      "median_max_abs_z": "tie",
+      "any_target_gt2_fraction": "moderate_win",
+      "mean_abs_coverage90_error": "moderate_win",
+      "mean_cdf_at_truth_ks": "moderate_win",
+      "target1_nmae": "loss",
+      "target2_nmae": "strong_win",
+      "target3_nmae": "strong_win",
+      "best_plane_separated_fraction": "loss"
+    },
+    "excluded_losses": [
+      "target1_nmae",
+      "best_plane_separated_fraction"
+    ],
+    "excluded_ties": [
+      "median_max_abs_z"
+    ]
+  },
+  "figure_manifest": {
+    "pdf": "outputs/effective_basis_paired_bootstrap_0522/figure_selected_effective_wins_0522.pdf",
+    "png": "outputs/effective_basis_paired_bootstrap_0522/figure_selected_effective_wins_0522.png",
+    "report_pdf": "external_assets/figure_selected_effective_wins_0522.pdf",
+    "report_png": "external_assets/figure_selected_effective_wins_0522.png"
+  }
+}

@@ -1,0 +1,45 @@
+dataset_path: outputs/residual_v1_realism_wsl_16384/residual_v1_pilot_dataset_merged.npz
+encoder_checkpoint: outputs/hgnn_train_residual_realism_wsl_16384_formal/hgnn_encoder_checkpoint.pt
+dataset_adapter:
+  kind: residual_v1_formal
+target_names:
+  - beta
+  - phi_star
+  - m_eff
+embedding_strategy: physical_split_joint_4d
+bridge_summary_strategy: cross_block_v1
+global_feature_fields:
+  - split_foreground_power_total
+  - split_background_power_total
+  - split_foreground_fourth_total
+  - total_residual_rms_per_pulsar
+  - cadence_summary
+angular_conditioning_feature_fields:
+  - systematics_observable_features
+  - cadence_summary
+seed: 2026
+train_fraction: 0.7
+test_fraction: 0.2
+max_num_epochs: 6
+training_batch_size: 512
+posterior_hidden_features: 96
+posterior_num_transforms: 4
+target_transform: standardize
+posterior_validation_fraction: 0.1
+posterior_stop_after_epochs: 20
+selection_max_evaluations: 128
+selection_num_seeds: 3
+selection_seed_stride: 1000
+selection_variance_penalty: 0.5
+selection_cdf_weight: 0.25
+selection_zscore_weight: 0.01
+selection_regime_stratified: false
+selection_regime_metric_weight: 0.0
+num_posterior_samples: 256
+max_test_evaluations: 256
+device: cpu
+output:
+  directory: outputs/sbi_reduced_astrophysical_mainline
+  filename: sbi_reduced_results.json
+  summary_filename: sbi_reduced_summary.md
+  posterior_artifact_filename: sbi_reduced_posterior_artifact.pt

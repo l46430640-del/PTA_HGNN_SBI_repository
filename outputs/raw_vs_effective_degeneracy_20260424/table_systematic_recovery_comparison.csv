@@ -1,0 +1,7 @@
+metric,raw_4d,effective_3d
+median_sample_max_abs_z,1.5441352,1.1762723
+mean_sample_max_abs_z,1.5667673,1.2806464
+fraction_all_targets_within_1sigma,0.1875,0.328125
+fraction_any_target_outside_2sigma,0.22265625,0.1015625
+mean_abs_z,0.93404494,0.74902947
+median_abs_z,0.8565672,0.62301679

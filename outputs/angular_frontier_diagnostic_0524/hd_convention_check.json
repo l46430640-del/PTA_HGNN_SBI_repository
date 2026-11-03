@@ -1,0 +1,35 @@
+{
+  "status": "convention_diagnostic_only",
+  "fitted_hd_amplitude": 8.346706323972315,
+  "offdiag_correlation": 0.9982748299101749,
+  "fractional_residual_scatter": 0.0508781065714081,
+  "hd_template_offdiag": [
+    -0.13193213271533605,
+    -0.03563292185614325,
+    -0.14320526629994862,
+    -0.13193213271533605,
+    0.1133234823347258,
+    -0.14743764068748672,
+    -0.03563292185614325,
+    0.1133234823347258,
+    -0.032858506078957614,
+    -0.14320526629994862,
+    -0.14743764068748672,
+    -0.032858506078957614
+  ],
+  "measured_offdiag_normalized": [
+    -0.13098451923115184,
+    -0.040518177868883766,
+    -0.14159502312505806,
+    -0.13098451923115184,
+    0.11412868657410173,
+    -0.1508184336230812,
+    -0.040518177868883766,
+    0.11412868657410173,
+    -0.02043661883259116,
+    -0.14159502312505806,
+    -0.1508184336230812,
+    -0.02043661883259116
+  ],
+  "note": "The HD panel checks the adopted response convention; residual scatter <= 0.05 is recorded as a convention validation, while larger scatter is retained as a diagnostic-only comparison."
+}

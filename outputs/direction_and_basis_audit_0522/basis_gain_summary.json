@@ -1,0 +1,56 @@
+{
+  "raw_basis": {
+    "median_sample_max_abs_z": 1.1444071194671555,
+    "any_target_gt_2sigma_fraction": 0.1171875,
+    "median_max_abs_posterior_correlation": 0.45025080498341485,
+    "median_covariance_condition_number": 487132.11348391976,
+    "best_plane": {
+      "pair": [
+        "beta",
+        "ell_M"
+      ],
+      "median_local_separation": 1.186582985925745,
+      "median_posterior_radius": 0.17245650773480425,
+      "median_bias_radius": 0.1105990632468547,
+      "separated_fraction": 0.3203125,
+      "separated_fraction_sigma": 0.02916228851882639,
+      "boundary_fraction": 0.34375,
+      "mixed_fraction": 0.3359375
+    }
+  },
+  "effective_basis": {
+    "median_sample_max_abs_z": 1.1196415950230447,
+    "any_target_gt_2sigma_fraction": 0.1015625,
+    "median_max_abs_posterior_correlation": 0.3820612338432636,
+    "median_covariance_condition_number": 16.0589694551579,
+    "best_plane": {
+      "pair": [
+        "phi_eff",
+        "m_eff"
+      ],
+      "median_local_separation": 1.0597594191464257,
+      "median_posterior_radius": 0.2221112777055091,
+      "median_bias_radius": 0.17769413261958217,
+      "separated_fraction": 0.26171875,
+      "separated_fraction_sigma": 0.02747314355494783,
+      "boundary_fraction": 0.2890625,
+      "mixed_fraction": 0.44921875
+    }
+  },
+  "votes": {
+    "calibration_votes": [
+      true,
+      true
+    ],
+    "geometry_votes": [
+      true,
+      true,
+      false
+    ],
+    "direction_votes": [
+      true,
+      true
+    ],
+    "categories_won": 3
+  }
+}

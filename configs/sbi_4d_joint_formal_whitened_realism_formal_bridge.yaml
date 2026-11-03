@@ -1,0 +1,33 @@
+dataset_path: outputs/residual_v1_realism_formal_rngsplit/residual_v1_pilot_dataset.npz
+encoder_checkpoint: outputs/hgnn_train_residual_realism_formal/hgnn_encoder_checkpoint.pt
+seed: 2026
+dataset_adapter:
+  kind: residual_v1_formal
+global_feature_fields:
+  - split_foreground_power_total
+  - split_background_power_total
+  - split_foreground_fourth_total
+  - total_residual_rms_per_pulsar
+  - cadence_summary
+systematics_feature_field: systematics_observable_features
+bridge_summary_strategy: cross_block_v1
+target_names:
+  - phi_star
+  - M_BH_max
+  - beta
+  - b_BH
+embedding_strategy: physical_split_joint_4d
+train_fraction: 0.7
+test_fraction: 0.2
+target_transform: whiten
+max_num_epochs: 24
+training_batch_size: 128
+posterior_hidden_features: 96
+posterior_num_transforms: 4
+num_posterior_samples: 256
+max_test_evaluations: 64
+device: cpu
+output:
+  directory: outputs/sbi_4d_joint_formal_whitened_realism_formal_bridge
+  filename: sbi_4d_results.json
+  summary_filename: sbi_4d_summary.md

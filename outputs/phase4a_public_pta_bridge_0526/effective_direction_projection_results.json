@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "amplitude_component_abs": 1.0,
+      "bridge_reading": "dominant power-law spectral response",
+      "bridge_vector_norm": 1.2331449065606088,
+      "d_gamma_cp": 0.9999999999999987,
+      "d_log10_A": -0.721558286333388,
+      "spectral_component_abs": 1.0,
+      "target": "beta",
+      "unit_amplitude_alignment": 0.5851366554689034,
+      "unit_spectral_alignment": 0.8109347041696181
+    },
+    {
+      "amplitude_component_abs": 0.37009103395900705,
+      "bridge_reading": "amplitude-side response with beta compensation",
+      "bridge_vector_norm": 0.392092333246761,
+      "d_gamma_cp": -0.2870972540859671,
+      "d_log10_A": 0.26704225225081285,
+      "spectral_component_abs": 0.2870972540859675,
+      "target": "phi_eff",
+      "unit_amplitude_alignment": 0.6810698134277249,
+      "unit_spectral_alignment": 0.7322184846325065
+    },
+    {
+      "amplitude_component_abs": 0.13842595203296368,
+      "bridge_reading": "weak in single power-law slope; finite-source moment complement required",
+      "bridge_vector_norm": 0.09988239273297304,
+      "d_gamma_cp": -5.035498325101892e-16,
+      "d_log10_A": 0.09988239273297304,
+      "spectral_component_abs": 5.035498325101899e-16,
+      "target": "m_eff",
+      "unit_amplitude_alignment": 1.0,
+      "unit_spectral_alignment": 5.041427410098056e-15
+    }
+  ]
+}

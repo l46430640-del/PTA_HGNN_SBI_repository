@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "doi": "10.5281/zenodo.16051178",
+      "file_count": 1,
+      "file_statuses": "skipped_too_large",
+      "product": "nanograv_timing",
+      "status": "metadata_ok",
+      "title": "The NANOGrav 15-Year Data Set"
+    },
+    {
+      "doi": "10.5281/zenodo.8060824",
+      "file_count": 1,
+      "file_statuses": "cached",
+      "product": "nanograv_free_spectra_kde",
+      "status": "metadata_ok",
+      "title": "KDE Representations of the Gravitational Wave Background Free Spectra Present in the NANOGrav 15-Year Dataset"
+    },
+    {
+      "doi": "10.5281/zenodo.8092346",
+      "file_count": 1,
+      "file_statuses": "cached",
+      "product": "nanograv_sensitivity_curves",
+      "status": "metadata_ok",
+      "title": "Noise Spectra and Stochastic Background Sensitivity Curve for the NG15-year Dataset"
+    },
+    {
+      "doi": "10.5281/zenodo.16051178",
+      "file_count": 76,
+      "file_statuses": "local",
+      "product": "local_nanograv15_timing_release",
+      "status": "parsed_local_timing_release",
+      "title": "local extracted NANOGrav 15-year timing release"
+    }
+  ]
+}

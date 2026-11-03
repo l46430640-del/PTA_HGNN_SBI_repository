@@ -1,0 +1,208 @@
+{
+  "status": "needs_review",
+  "target_set": [
+    "beta",
+    "phi_eff",
+    "m_eff"
+  ],
+  "target_names": [
+    "beta",
+    "phi_eff",
+    "m_eff"
+  ],
+  "selected_profiles": [
+    "nanograv15_public",
+    "ppta_dr3_public",
+    "ska_like_forecast"
+  ],
+  "posterior_samples": 1024,
+  "max_evaluations": 256,
+  "evaluated_profiles": [
+    "nanograv15_public",
+    "ppta_dr3_public",
+    "ska_like_forecast"
+  ],
+  "strong_profiles": [
+    "ska_like_forecast"
+  ],
+  "beta_m_eff_compatible_profiles": [
+    "ska_like_forecast"
+  ],
+  "decision_messages": [
+    "nanograv15_public: min_C90=0.840, beta_m_eff_min_C90=0.840, any>|z|2=0.051",
+    "ppta_dr3_public: min_C90=0.418, beta_m_eff_min_C90=0.418, any>|z|2=0.496",
+    "ska_like_forecast: min_C90=0.945, beta_m_eff_min_C90=0.945, any>|z|2=0.000"
+  ],
+  "rows": [
+    {
+      "profile": "nanograv15_public",
+      "label": "NANOGrav 15yr",
+      "status": "evaluated",
+      "target": "beta",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.34639742888554964,
+      "posterior_std_mean": 0.40396883057241995,
+      "z_mean": 0.03340176455609391,
+      "z_std": 0.9950384072916221,
+      "cdf_mean": 0.5089225769042969,
+      "C90": 0.92578125,
+      "C90_binomial_sigma": 0.016382909247859002,
+      "any_target_abs_z_gt2": 0.05078125
+    },
+    {
+      "profile": "nanograv15_public",
+      "label": "NANOGrav 15yr",
+      "status": "evaluated",
+      "target": "phi_eff",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.8541474863932995,
+      "posterior_std_mean": 1.3631320713971908,
+      "z_mean": 0.021212064826442955,
+      "z_std": 0.7721238392350858,
+      "cdf_mean": 0.511749267578125,
+      "C90": 0.98046875,
+      "C90_binomial_sigma": 0.008648920695272632,
+      "any_target_abs_z_gt2": 0.05078125
+    },
+    {
+      "profile": "nanograv15_public",
+      "label": "NANOGrav 15yr",
+      "status": "evaluated",
+      "target": "m_eff",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.9292833873940016,
+      "posterior_std_mean": 0.9355128943418827,
+      "z_mean": -0.21711858043516807,
+      "z_std": 1.137224167086583,
+      "cdf_mean": 0.4465065002441406,
+      "C90": 0.83984375,
+      "C90_binomial_sigma": 0.022921931500095458,
+      "any_target_abs_z_gt2": 0.05078125
+    },
+    {
+      "profile": "ppta_dr3_public",
+      "label": "PPTA DR3",
+      "status": "evaluated",
+      "target": "beta",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.3477852637316344,
+      "posterior_std_mean": 0.36833404938283976,
+      "z_mean": 0.0015826500148598023,
+      "z_std": 1.090953731216135,
+      "cdf_mean": 0.5017509460449219,
+      "C90": 0.86328125,
+      "C90_binomial_sigma": 0.02147188690678224,
+      "any_target_abs_z_gt2": 0.49609375
+    },
+    {
+      "profile": "ppta_dr3_public",
+      "label": "PPTA DR3",
+      "status": "evaluated",
+      "target": "phi_eff",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.9005976180006781,
+      "posterior_std_mean": 1.2639499722429948,
+      "z_mean": -0.22394001731257762,
+      "z_std": 0.8403012987600635,
+      "cdf_mean": 0.43572998046875,
+      "C90": 0.953125,
+      "C90_binomial_sigma": 0.013210692635223323,
+      "any_target_abs_z_gt2": 0.49609375
+    },
+    {
+      "profile": "ppta_dr3_public",
+      "label": "PPTA DR3",
+      "status": "evaluated",
+      "target": "m_eff",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.9846138220680323,
+      "posterior_std_mean": 0.4910689132021575,
+      "z_mean": 0.7581148981436835,
+      "z_std": 2.207211379867925,
+      "cdf_mean": 0.6033554077148438,
+      "C90": 0.41796875,
+      "C90_binomial_sigma": 0.030826560814564648,
+      "any_target_abs_z_gt2": 0.49609375
+    },
+    {
+      "profile": "ska_like_forecast",
+      "label": "SKA-like",
+      "status": "evaluated",
+      "target": "beta",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.35156294404145993,
+      "posterior_std_mean": 0.39770845036531277,
+      "z_mean": 0.04173154986644833,
+      "z_std": 1.0165992234302663,
+      "cdf_mean": 0.5116348266601562,
+      "C90": 0.9453125,
+      "C90_binomial_sigma": 0.014210578330913328,
+      "any_target_abs_z_gt2": 0.0
+    },
+    {
+      "profile": "ska_like_forecast",
+      "label": "SKA-like",
+      "status": "evaluated",
+      "target": "phi_eff",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.9363424544381225,
+      "posterior_std_mean": 1.3898375822679596,
+      "z_mean": -0.2970340818564906,
+      "z_std": 0.780698596580542,
+      "cdf_mean": 0.4088325500488281,
+      "C90": 0.96484375,
+      "C90_binomial_sigma": 0.01151091331457645,
+      "any_target_abs_z_gt2": 0.0
+    },
+    {
+      "profile": "ska_like_forecast",
+      "label": "SKA-like",
+      "status": "evaluated",
+      "target": "m_eff",
+      "n_evaluated": 256,
+      "posterior_samples": 1024,
+      "posterior_mean_mae": 0.9214758860789236,
+      "posterior_std_mean": 1.0722557242420092,
+      "z_mean": -0.06750748126209784,
+      "z_std": 0.9935650472466852,
+      "cdf_mean": 0.4802970886230469,
+      "C90": 0.97265625,
+      "C90_binomial_sigma": 0.010192688352123096,
+      "any_target_abs_z_gt2": 0.0
+    }
+  ],
+  "examples_by_profile": {
+    "nanograv15_public": {
+      "target_names": [
+        "beta",
+        "phi_eff",
+        "m_eff"
+      ],
+      "n_evaluated": 256
+    },
+    "ppta_dr3_public": {
+      "target_names": [
+        "beta",
+        "phi_eff",
+        "m_eff"
+      ],
+      "n_evaluated": 256
+    },
+    "ska_like_forecast": {
+      "target_names": [
+        "beta",
+        "phi_eff",
+        "m_eff"
+      ],
+      "n_evaluated": 256
+    }
+  }
+}

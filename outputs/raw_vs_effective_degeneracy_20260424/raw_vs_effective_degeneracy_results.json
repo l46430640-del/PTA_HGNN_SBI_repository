@@ -1,0 +1,186 @@
+{
+  "sample_index": 105,
+  "sample_selection": "fixed representative external-test example used to show raw-coordinate degeneracy without optimizing recovery error",
+  "num_posterior_samples": 2048,
+  "raw": {
+    "plot_names": [
+      "phi_star",
+      "beta",
+      "ell_M",
+      "b_BH"
+    ],
+    "plot_truth": [
+      79.89045214816619,
+      2.2545980884899506,
+      -0.17390969395800407,
+      1.2592020208610955
+    ],
+    "posterior_mean_plot": [
+      118.70718822293996,
+      2.2841962778363594,
+      -0.20106134079585633,
+      1.3242560433349049
+    ],
+    "posterior_std_plot": [
+      33.35056878765674,
+      0.029029265283020578,
+      0.040326128386568016,
+      0.45971870293996403
+    ],
+    "z_score_plot": [
+      -1.1639002717440938,
+      -1.0195982935786176,
+      0.6733016018194308,
+      -0.1415083224976057
+    ],
+    "summary": {
+      "pairwise_corr": {
+        "phi_star__beta": 0.553177467847605,
+        "phi_star__ell_M": -0.6713053798440347,
+        "phi_star__b_BH": -0.10589494724336201,
+        "beta__ell_M": -0.37790035741232125,
+        "beta__b_BH": -0.03514406121426661,
+        "ell_M__b_BH": -0.1305492787414265
+      },
+      "max_abs_corr_pair": "phi_star__ell_M",
+      "max_abs_corr": 0.6713053798440347,
+      "covariance_condition_number": 7.972048246805671,
+      "posterior_std": [
+        33.35056878765674,
+        0.029029265283020578,
+        0.040326128386568016,
+        0.45971870293996403
+      ]
+    }
+  },
+  "effective": {
+    "target_names": [
+      "beta",
+      "phi_eff",
+      "m_eff"
+    ],
+    "truth": [
+      2.2545980884899506,
+      -0.396491873742905,
+      -1.4213729397175874
+    ],
+    "posterior_mean": [
+      2.2841962778363594,
+      0.1525566174612941,
+      -1.4498869879401053
+    ],
+    "posterior_std": [
+      0.029029265283020578,
+      0.48986715068411,
+      0.20666962257564253
+    ],
+    "z_score": [
+      -1.0195982935786176,
+      -1.1208110003649787,
+      0.13796922773244802
+    ],
+    "summary": {
+      "pairwise_corr": {
+        "beta__phi_eff": 0.4795057869553703,
+        "beta__m_eff": -0.14139960665614063,
+        "phi_eff__m_eff": -0.23833257250151962
+      },
+      "max_abs_corr_pair": "beta__phi_eff",
+      "max_abs_corr": 0.4795057869553703,
+      "covariance_condition_number": 3.142990760796834,
+      "posterior_std": [
+        0.029029265283020578,
+        0.48986715068411,
+        0.20666962257564253
+      ]
+    }
+  },
+  "definitions": {
+    "phi_eff": "phi_eff = 0.707 * z(phi_star) -0.707 * z(beta)",
+    "m_eff": "m_eff = 0.181 * z(phi_star) + 0.983 * z(log10(M_BH_max / 1e10 M_sun))",
+    "standardization_source": "canonical external benchmark truth set"
+  },
+  "claim_scope": "diagnostic raw-vs-effective posterior comparison; not new training and not a raw-4D headline claim",
+  "comparison_type": "same raw posterior, shown first in raw coordinates and then projected into effective coordinates",
+  "contrast_example": {
+    "sample_index": 236,
+    "raw_z_score": [
+      2.1755035644543046,
+      -2.3913837044113917,
+      -0.39828642231876366,
+      2.4574732831249544
+    ],
+    "effective_z_score": [
+      0.46079239059103466,
+      -0.23015524914730348,
+      -0.46800837907987686
+    ],
+    "raw_max_abs_z": 2.4574732831249544,
+    "effective_max_abs_z": 0.46800837907987686,
+    "raw_summary": {
+      "pairwise_corr": {
+        "phi_star__beta": 0.04914592768033216,
+        "phi_star__ell_M": -0.755611622422915,
+        "phi_star__b_BH": 0.06230510713572625,
+        "beta__ell_M": -0.023237211955872195,
+        "beta__b_BH": 0.044971909083933455,
+        "ell_M__b_BH": -0.030696480380225943
+      },
+      "max_abs_corr_pair": "phi_star__ell_M",
+      "max_abs_corr": 0.755611622422915,
+      "covariance_condition_number": 7.254250891780921,
+      "posterior_std": [
+        38.728670478489235,
+        0.01634950758047697,
+        0.010647381787689246,
+        0.42282403979289634
+      ]
+    },
+    "effective_summary": {
+      "pairwise_corr": {
+        "beta__phi_eff": -0.2921116618423752,
+        "beta__m_eff": -0.15243074379395843,
+        "phi_eff__m_eff": 0.1907416071423695
+      },
+      "max_abs_corr_pair": "beta__phi_eff",
+      "max_abs_corr": 0.2921116618423752,
+      "covariance_condition_number": 2.0301776223301378,
+      "posterior_std": [
+        0.03364270159848429,
+        0.1666840959779646,
+        0.07120717455246885
+      ]
+    },
+    "comparison_type": "raw 4D posterior artifact versus reduced effective posterior artifact for the same external-test realization"
+  },
+  "systematic": {
+    "raw_4d": {
+      "median_sample_max_abs_z": 1.5441351993642551,
+      "mean_sample_max_abs_z": 1.5667672780717354,
+      "fraction_all_targets_within_1sigma": 0.1875,
+      "fraction_any_target_outside_2sigma": 0.22265625,
+      "mean_abs_z": 0.9340449417101301,
+      "median_abs_z": 0.8565671982985323
+    },
+    "effective_3d": {
+      "median_sample_max_abs_z": 1.1762723255758396,
+      "mean_sample_max_abs_z": 1.2806464336726495,
+      "fraction_all_targets_within_1sigma": 0.328125,
+      "fraction_any_target_outside_2sigma": 0.1015625,
+      "mean_abs_z": 0.74902947400686,
+      "median_abs_z": 0.6230167883252976
+    },
+    "raw_target_names": [
+      "phi_star",
+      "M_BH_max",
+      "beta",
+      "b_BH"
+    ],
+    "effective_target_names": [
+      "beta",
+      "phi_eff",
+      "m_eff"
+    ],
+    "n_external": 256
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "baseline_config_path": "configs/prototype.yaml",
+  "scans": {
+    "baseline": {
+      "population": {
+        "beta": 2.6666666667,
+        "phi_star": 120.0,
+        "M_BH_max": 10000000000.0
+      },
+      "summary": {
+        "integrated_strain_power": 1.1834721338856023e-34,
+        "high_frequency_fraction": 4.574787259626176e-06,
+        "bright_source_dominance": 3.348263281190325e-05,
+        "expected_counts_total_on_sky": 120.0
+      }
+    },
+    "beta": [
+      {
+        "beta": 2.0,
+        "summary": {
+          "integrated_strain_power": 1.4884581191087424e-34,
+          "high_frequency_fraction": 1.6343673868215883e-05,
+          "bright_source_dominance": 2.990462724455499e-05,
+          "expected_counts_total_on_sky": 120.0
+        }
+      },
+      {
+        "beta": 2.2222222222222223,
+        "summary": {
+          "integrated_strain_power": 1.3598294476072795e-34,
+          "high_frequency_fraction": 1.0766381357920278e-05,
+          "bright_source_dominance": 3.1271241866399304e-05,
+          "expected_counts_total_on_sky": 120.0
+        }
+      },
+      {
+        "beta": 2.4444444444444446,
+        "summary": {
+          "integrated_strain_power": 1.26049220841636e-34,
+          "high_frequency_fraction": 7.039651976749958e-06,
+          "bright_source_dominance": 3.245736225040381e-05,
+          "expected_counts_total_on_sky": 120.00000000000003
+        }
+      },
+      {
+        "beta": 2.666666666666667,
+        "summary": {
+          "integrated_strain_power": 1.1834721338957676e-34,
+          "high_frequency_fraction": 4.574787259923774e-06,
+          "bright_source_dominance": 3.3482632811760555e-05,
+          "expected_counts_total_on_sky": 120.0
+        }
+      },
+      {
+        "beta": 2.888888888888889,
+        "summary": {
+          "integrated_strain_power": 1.1234012402826476e-34,
+          "high_frequency_fraction": 2.95800326826255e-06,
+          "bright_source_dominance": 3.436639761061035e-05,
+          "expected_counts_total_on_sky": 120.00000000000003
+        }
+      },
+      {
+        "beta": 3.111111111111111,
+        "summary": {
+          "integrated_strain_power": 1.0762116762421355e-34,
+          "high_frequency_fraction": 1.9046536125537834e-06,
+          "bright_source_dominance": 3.512675482729716e-05,
+          "expected_counts_total_on_sky": 119.99999999999997
+        }
+      },
+      {
+        "beta": 3.3333333333333335,
+        "summary": {
+          "integrated_strain_power": 1.0388479359196755e-34,
+          "high_frequency_fraction": 1.2221740422584414e-06,
+          "bright_source_dominance": 3.578011598264907e-05,
+          "expected_counts_total_on_sky": 119.99999999999996
+        }
+      }
+    ],
+    "phi_eff": [
+      {
+        "delta_phi_eff": -1.0,
+        "phi_star": 87.68480964628651,
+        "beta": 2.9537639207859656,
+        "summary": {
+          "integrated_strain_power": 8.09949264914213e-35,
+          "high_frequency_fraction": 1.9015180014394459e-06,
+          "bright_source_dominance": 2.5282719934013307e-05,
+          "expected_counts_total_on_sky": 87.68480964628654
+        }
+      },
+      {
+        "delta_phi_eff": -0.6666666666666667,
+        "phi_star": 98.456539764191,
+        "beta": 2.8580648360906435,
+        "summary": {
+          "integrated_strain_power": 9.278575305137093e-35,
+          "high_frequency_fraction": 2.578964912300598e-06,
+          "bright_source_dominance": 2.810243169943208e-05,
+          "expected_counts_total_on_sky": 98.45653976419104
+        }
+      },
+      {
+        "delta_phi_eff": -0.33333333333333337,
+        "phi_star": 109.2282698820955,
+        "beta": 2.762365751395322,
+        "summary": {
+          "integrated_strain_power": 1.0520404750378667e-34,
+          "high_frequency_fraction": 3.4531617603493846e-06,
+          "bright_source_dominance": 3.0838305419804924e-05,
+          "expected_counts_total_on_sky": 109.22826988209547
+        }
+      },
+      {
+        "delta_phi_eff": 0.0,
+        "phi_star": 120.0,
+        "beta": 2.6666666667,
+        "summary": {
+          "integrated_strain_power": 1.1834721338856023e-34,
+          "high_frequency_fraction": 4.574787259626176e-06,
+          "bright_source_dominance": 3.348263281190325e-05,
+          "expected_counts_total_on_sky": 120.0
+        }
+      },
+      {
+        "delta_phi_eff": 0.33333333333333326,
+        "phi_star": 130.7717301179045,
+        "beta": 2.5709675820046782,
+        "summary": {
+          "integrated_strain_power": 1.323281363937301e-34,
+          "high_frequency_fraction": 6.006284614926006e-06,
+          "bright_source_dominance": 3.602713442303071e-05,
+          "expected_counts_total_on_sky": 130.7717301179045
+        }
+      },
+      {
+        "delta_phi_eff": 0.6666666666666665,
+        "phi_star": 141.543460235809,
+        "beta": 2.475268497309356,
+        "summary": {
+          "integrated_strain_power": 1.4727751336220585e-34,
+          "high_frequency_fraction": 7.824266013786999e-06,
+          "bright_source_dominance": 3.8462945038731866e-05,
+          "expected_counts_total_on_sky": 141.543460235809
+        }
+      },
+      {
+        "delta_phi_eff": 1.0,
+        "phi_star": 152.3151903537135,
+        "beta": 2.3795694126140345,
+        "summary": {
+          "integrated_strain_power": 1.6334644330449688e-34,
+          "high_frequency_fraction": 1.0122310300723585e-05,
+          "bright_source_dominance": 4.078060723728059e-05,
+          "expected_counts_total_on_sky": 152.3151903537135
+        }
+      }
+    ],
+    "m_eff": [
+      {
+        "delta_m_eff": -1.0,
+        "phi_star": 111.724263026018,
+        "M_BH_max": 7177508824.44129,
+        "log10_M_BH_max_over_1e10": -0.14402626488456652,
+        "summary": {
+          "integrated_strain_power": 9.065881954036241e-35,
+          "high_frequency_fraction": 3.50447467862466e-06,
+          "bright_source_dominance": 2.5855076056903938e-05,
+          "expected_counts_total_on_sky": 111.72426302601801
+        }
+      },
+      {
+        "delta_m_eff": -0.6666666666666667,
+        "phi_star": 114.48284201734533,
+        "M_BH_max": 8016457419.127215,
+        "log10_M_BH_max_over_1e10": -0.09601750992304432,
+        "summary": {
+          "integrated_strain_power": 1.001392989564982e-34,
+          "high_frequency_fraction": 3.870948676670471e-06,
+          "bright_source_dominance": 2.8601582637855367e-05,
+          "expected_counts_total_on_sky": 114.48284201734533
+        }
+      },
+      {
+        "delta_m_eff": -0.33333333333333337,
+        "phi_star": 117.24142100867266,
+        "M_BH_max": 8953467160.33918,
+        "log10_M_BH_max_over_1e10": -0.04800875496152217,
+        "summary": {
+          "integrated_strain_power": 1.0904624024880818e-34,
+          "high_frequency_fraction": 4.2152521915535394e-06,
+          "bright_source_dominance": 3.114384478234231e-05,
+          "expected_counts_total_on_sky": 117.24142100867265
+        }
+      },
+      {
+        "delta_m_eff": 0.0,
+        "phi_star": 120.0,
+        "M_BH_max": 10000000000.0,
+        "log10_M_BH_max_over_1e10": -1.734723475976807e-18,
+        "summary": {
+          "integrated_strain_power": 1.1834721338856023e-34,
+          "high_frequency_fraction": 4.574787259626176e-06,
+          "bright_source_dominance": 3.348263281190325e-05,
+          "expected_counts_total_on_sky": 120.0
+        }
+      },
+      {
+        "delta_m_eff": 0.33333333333333326,
+        "phi_star": 122.75857899132734,
+        "M_BH_max": 11168857629.027338,
+        "log10_M_BH_max_over_1e10": 0.04800875496152214,
+        "summary": {
+          "integrated_strain_power": 1.3275321954278256e-34,
+          "high_frequency_fraction": 5.131660645398716e-06,
+          "bright_source_dominance": 3.5628387563702666e-05,
+          "expected_counts_total_on_sky": 122.75857899132735
+        }
+      },
+      {
+        "delta_m_eff": 0.6666666666666665,
+        "phi_star": 125.51715798265467,
+        "M_BH_max": 12474338073.748219,
+        "log10_M_BH_max_over_1e10": 0.09601750992304431,
+        "summary": {
+          "integrated_strain_power": 1.669693948235454e-34,
+          "high_frequency_fraction": 6.454308794566721e-06,
+          "bright_source_dominance": 3.7597133809116313e-05,
+          "expected_counts_total_on_sky": 125.51715798265467
+        }
+      },
+      {
+        "delta_m_eff": 1.0,
+        "phi_star": 128.275736973982,
+        "M_BH_max": 13932410596.2049,
+        "log10_M_BH_max_over_1e10": 0.1440262648845665,
+        "summary": {
+          "integrated_strain_power": 2.5258108854454664e-34,
+          "high_frequency_fraction": 9.763683595171137e-06,
+          "bright_source_dominance": 3.940747596154754e-05,
+          "expected_counts_total_on_sky": 128.27573697398202
+        }
+      }
+    ],
+    "phi_eff_definition": "phi_eff = 0.707 * z(phi_star) -0.707 * z(beta)"
+  }
+}

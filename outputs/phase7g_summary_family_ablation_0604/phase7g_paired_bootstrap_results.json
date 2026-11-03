@@ -1,0 +1,546 @@
+{
+  "bootstrap_replicates": 20000,
+  "seed": 20260604,
+  "rows": [
+    {
+      "setting": "no_explicit_frequency",
+      "target": "beta",
+      "metric": "nmae",
+      "point_degradation": 0.019291352387705744,
+      "ci95_low": 0.003300714259803625,
+      "ci95_high": 0.03656108530854525,
+      "p_degradation": 0.99175
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "beta",
+      "metric": "posterior_width",
+      "point_degradation": 0.005475759434973854,
+      "ci95_low": 0.0022928864536494536,
+      "ci95_high": 0.00905524637450952,
+      "p_degradation": 0.9998
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "beta",
+      "metric": "abs_z",
+      "point_degradation": 0.007575697173872924,
+      "ci95_low": -0.005524017226812359,
+      "ci95_high": 0.021076626874832766,
+      "p_degradation": 0.87015
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "phi_eff",
+      "metric": "nmae",
+      "point_degradation": -0.01821593533110782,
+      "ci95_low": -0.03231110436333375,
+      "ci95_high": -0.0038080714209302326,
+      "p_degradation": 0.0055
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "phi_eff",
+      "metric": "posterior_width",
+      "point_degradation": -0.04989299177549979,
+      "ci95_low": -0.05768583055128053,
+      "ci95_high": -0.04173621024214652,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "phi_eff",
+      "metric": "abs_z",
+      "point_degradation": 0.06070659061676951,
+      "ci95_low": 0.022470264246625928,
+      "ci95_high": 0.09925842659130393,
+      "p_degradation": 0.9992
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "m_eff",
+      "metric": "nmae",
+      "point_degradation": 0.026793836134331894,
+      "ci95_low": 0.014167105857009615,
+      "ci95_high": 0.03970084425739768,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "m_eff",
+      "metric": "posterior_width",
+      "point_degradation": 0.0063744674896888415,
+      "ci95_low": 0.00020339450941345488,
+      "ci95_high": 0.012543632587068995,
+      "p_degradation": 0.9791
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "m_eff",
+      "metric": "abs_z",
+      "point_degradation": 0.10661577010036333,
+      "ci95_low": 0.03248860809874239,
+      "ci95_high": 0.18073821923059735,
+      "p_degradation": 0.99775
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "all",
+      "metric": "any_target_gt_2sigma",
+      "point_degradation": 0.05859375,
+      "ci95_low": 0.01953125,
+      "ci95_high": 0.1015625,
+      "p_degradation": 0.9973
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "all",
+      "metric": "max_posterior_corr",
+      "point_degradation": -0.0580690104364176,
+      "ci95_low": -0.0678248078874932,
+      "ci95_high": -0.047802456053000306,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "target": "all",
+      "metric": "log10_condition",
+      "point_degradation": -0.23287835733779416,
+      "ci95_low": -0.2583669830411897,
+      "ci95_high": -0.2069980891049447,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "beta",
+      "metric": "nmae",
+      "point_degradation": -0.7813983883190025,
+      "ci95_low": -0.8421400585959803,
+      "ci95_high": -0.720358081111865,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "beta",
+      "metric": "posterior_width",
+      "point_degradation": -0.3642115072344285,
+      "ci95_low": -0.36745733483836907,
+      "ci95_high": -0.3605701875184553,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "beta",
+      "metric": "abs_z",
+      "point_degradation": -0.08769877141550542,
+      "ci95_low": -0.19082252893023796,
+      "ci95_high": 0.017094134415338285,
+      "p_degradation": 0.05195
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "phi_eff",
+      "metric": "nmae",
+      "point_degradation": 0.014185617925578146,
+      "ci95_low": -0.030190143706829924,
+      "ci95_high": 0.06110111028290256,
+      "p_degradation": 0.7245
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "phi_eff",
+      "metric": "posterior_width",
+      "point_degradation": 0.002445880401458783,
+      "ci95_low": -0.01588276345554328,
+      "ci95_high": 0.02116326746626921,
+      "p_degradation": 0.6011
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "phi_eff",
+      "metric": "abs_z",
+      "point_degradation": -0.025146826484463973,
+      "ci95_low": -0.11721192218307042,
+      "ci95_high": 0.0698352374325021,
+      "p_degradation": 0.30115
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "m_eff",
+      "metric": "nmae",
+      "point_degradation": -0.0005578260119815375,
+      "ci95_low": -0.011614165398505284,
+      "ci95_high": 0.010696852119037181,
+      "p_degradation": 0.4606
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "m_eff",
+      "metric": "posterior_width",
+      "point_degradation": -0.0024731902954499454,
+      "ci95_low": -0.008025943586819363,
+      "ci95_high": 0.002821708939234171,
+      "p_degradation": 0.18335
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "m_eff",
+      "metric": "abs_z",
+      "point_degradation": 0.06536307186789186,
+      "ci95_low": -0.028834797117229274,
+      "ci95_high": 0.16343572118747626,
+      "p_degradation": 0.91325
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "all",
+      "metric": "any_target_gt_2sigma",
+      "point_degradation": 0.109375,
+      "ci95_low": 0.05859375,
+      "ci95_high": 0.16015625,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "all",
+      "metric": "max_posterior_corr",
+      "point_degradation": -0.43252843106326555,
+      "ci95_low": -0.45418389358320277,
+      "ci95_high": -0.41025753324150355,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "target": "all",
+      "metric": "log10_condition",
+      "point_degradation": 0.5687655261446196,
+      "ci95_low": 0.518800727332906,
+      "ci95_high": 0.6202028548780179,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "beta",
+      "metric": "nmae",
+      "point_degradation": -0.5290212697376777,
+      "ci95_low": -0.6001147121071604,
+      "ci95_high": -0.4581822571027203,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "beta",
+      "metric": "posterior_width",
+      "point_degradation": -0.2587526124195323,
+      "ci95_low": -0.262719871810335,
+      "ci95_high": -0.2545951328316277,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "beta",
+      "metric": "abs_z",
+      "point_degradation": 0.048347975137589386,
+      "ci95_low": -0.05493633600333733,
+      "ci95_high": 0.1548415953267892,
+      "p_degradation": 0.8181
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "phi_eff",
+      "metric": "nmae",
+      "point_degradation": 0.2910072096588751,
+      "ci95_low": 0.23351059559574136,
+      "ci95_high": 0.34988794639891396,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "phi_eff",
+      "metric": "posterior_width",
+      "point_degradation": 0.3149858745580742,
+      "ci95_low": 0.30037913324137416,
+      "ci95_high": 0.3298074433110893,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "phi_eff",
+      "metric": "abs_z",
+      "point_degradation": 0.08674618027651836,
+      "ci95_low": -0.01826930802948327,
+      "ci95_high": 0.1918814077532343,
+      "p_degradation": 0.9476
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "m_eff",
+      "metric": "nmae",
+      "point_degradation": 0.09853625118298776,
+      "ci95_low": 0.07384389799493639,
+      "ci95_high": 0.12422930975795618,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "m_eff",
+      "metric": "posterior_width",
+      "point_degradation": 0.10350618868524107,
+      "ci95_low": 0.09136598967264327,
+      "ci95_high": 0.11565521425736151,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "m_eff",
+      "metric": "abs_z",
+      "point_degradation": 0.08798914280818929,
+      "ci95_low": -0.019256341456601905,
+      "ci95_high": 0.19967419982114945,
+      "p_degradation": 0.9451
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "all",
+      "metric": "any_target_gt_2sigma",
+      "point_degradation": 0.140625,
+      "ci95_low": 0.0859375,
+      "ci95_high": 0.1953125,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "all",
+      "metric": "max_posterior_corr",
+      "point_degradation": -0.42935107743965295,
+      "ci95_low": -0.45109745755091435,
+      "ci95_high": -0.40670117948434154,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "target": "all",
+      "metric": "log10_condition",
+      "point_degradation": -0.038196815189866895,
+      "ci95_low": -0.08930285298146798,
+      "ci95_high": 0.01446690661668161,
+      "p_degradation": 0.07815
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "beta",
+      "metric": "nmae",
+      "point_degradation": -0.7887350023580353,
+      "ci95_low": -0.848534530681123,
+      "ci95_high": -0.7292057591778176,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "beta",
+      "metric": "posterior_width",
+      "point_degradation": -0.3632009302119549,
+      "ci95_low": -0.36628538237087904,
+      "ci95_high": -0.35966610048556213,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "beta",
+      "metric": "abs_z",
+      "point_degradation": -0.24333622590000045,
+      "ci95_low": -0.32992501965808435,
+      "ci95_high": -0.155087944250486,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "phi_eff",
+      "metric": "nmae",
+      "point_degradation": -0.11389105972355582,
+      "ci95_low": -0.1435702340463478,
+      "ci95_high": -0.08374180432491223,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "phi_eff",
+      "metric": "posterior_width",
+      "point_degradation": -0.1152550131176501,
+      "ci95_low": -0.12512953978542007,
+      "ci95_high": -0.10540567096714663,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "phi_eff",
+      "metric": "abs_z",
+      "point_degradation": -0.09152572628132763,
+      "ci95_low": -0.17825841831150158,
+      "ci95_high": -0.0030700885841010543,
+      "p_degradation": 0.02145
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "m_eff",
+      "metric": "nmae",
+      "point_degradation": 0.04997297768560454,
+      "ci95_low": 0.03121901096650007,
+      "ci95_high": 0.06944268583265663,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "m_eff",
+      "metric": "posterior_width",
+      "point_degradation": 0.06271541897337353,
+      "ci95_low": 0.05009674158188377,
+      "ci95_high": 0.0753154108912346,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "m_eff",
+      "metric": "abs_z",
+      "point_degradation": -0.01520662326251853,
+      "ci95_low": -0.10531522337268401,
+      "ci95_high": 0.0775692941017075,
+      "p_degradation": 0.37105
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "all",
+      "metric": "any_target_gt_2sigma",
+      "point_degradation": 0.03515625,
+      "ci95_low": -0.0078125,
+      "ci95_high": 0.078125,
+      "p_degradation": 0.9373
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "all",
+      "metric": "max_posterior_corr",
+      "point_degradation": -0.43986550875886954,
+      "ci95_low": -0.46515831984789685,
+      "ci95_high": -0.41421082749157906,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "target": "all",
+      "metric": "log10_condition",
+      "point_degradation": 0.361253742860962,
+      "ci95_low": 0.300155580242718,
+      "ci95_high": 0.42382510556289105,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "common_process_only",
+      "target": "beta",
+      "metric": "nmae",
+      "point_degradation": -0.8002980197541263,
+      "ci95_low": -0.8591808931080682,
+      "ci95_high": -0.7412507397015575,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "common_process_only",
+      "target": "beta",
+      "metric": "posterior_width",
+      "point_degradation": -0.350162028429098,
+      "ci95_low": -0.35322111721640814,
+      "ci95_high": -0.34671331090256724,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "common_process_only",
+      "target": "beta",
+      "metric": "abs_z",
+      "point_degradation": -0.5080904190840866,
+      "ci95_low": -0.5696023191280615,
+      "ci95_high": -0.4470297113216886,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "common_process_only",
+      "target": "phi_eff",
+      "metric": "nmae",
+      "point_degradation": 0.02325760604020493,
+      "ci95_low": -0.020590222573423706,
+      "ci95_high": 0.06814637951737479,
+      "p_degradation": 0.8458
+    },
+    {
+      "setting": "common_process_only",
+      "target": "phi_eff",
+      "metric": "posterior_width",
+      "point_degradation": 0.12264244347624116,
+      "ci95_low": 0.10190963087940194,
+      "ci95_high": 0.1430963497019852,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "common_process_only",
+      "target": "phi_eff",
+      "metric": "abs_z",
+      "point_degradation": -0.1604005709745869,
+      "ci95_low": -0.2539218500438517,
+      "ci95_high": -0.0672483399345028,
+      "p_degradation": 0.00035
+    },
+    {
+      "setting": "common_process_only",
+      "target": "m_eff",
+      "metric": "nmae",
+      "point_degradation": 0.22273148751153501,
+      "ci95_low": 0.18949663175457127,
+      "ci95_high": 0.2565131802132538,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "common_process_only",
+      "target": "m_eff",
+      "metric": "posterior_width",
+      "point_degradation": 0.28988092901029117,
+      "ci95_low": 0.2629524964044031,
+      "ci95_high": 0.31691111422796714,
+      "p_degradation": 1.0
+    },
+    {
+      "setting": "common_process_only",
+      "target": "m_eff",
+      "metric": "abs_z",
+      "point_degradation": -0.006056060133008553,
+      "ci95_low": -0.10188318588778138,
+      "ci95_high": 0.08873521937455363,
+      "p_degradation": 0.4508
+    },
+    {
+      "setting": "common_process_only",
+      "target": "all",
+      "metric": "any_target_gt_2sigma",
+      "point_degradation": -0.01953125,
+      "ci95_low": -0.0546875,
+      "ci95_high": 0.015625,
+      "p_degradation": 0.11745
+    },
+    {
+      "setting": "common_process_only",
+      "target": "all",
+      "metric": "max_posterior_corr",
+      "point_degradation": -0.28879633198786586,
+      "ci95_low": -0.3112923586949774,
+      "ci95_high": -0.26580709889807175,
+      "p_degradation": 0.0
+    },
+    {
+      "setting": "common_process_only",
+      "target": "all",
+      "metric": "log10_condition",
+      "point_degradation": 0.9167610656997103,
+      "ci95_low": 0.8685503203947416,
+      "ci95_high": 0.9665877139012224,
+      "p_degradation": 1.0
+    }
+  ]
+}

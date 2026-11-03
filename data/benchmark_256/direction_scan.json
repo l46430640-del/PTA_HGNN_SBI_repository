@@ -1,0 +1,108 @@
+{
+  "phi_eff": {
+    "current_minus45": {
+      "angle_deg": -45.0,
+      "first_weight": 0.7071067811865476,
+      "second_weight": -0.7071067811865476,
+      "nmae": 0.1617116726707667,
+      "mean_abs_z": 0.8872171069106645,
+      "median_abs_z": 0.7512081383637006,
+      "coverage_90": 0.88671875,
+      "admissible_normalization_side": true,
+      "meaningfully_compensated": true,
+      "beta_truth_abs_corr": 0.6909086840716689,
+      "headline_score": 1.4099301232701151
+    },
+    "best_meaningfully_compensated_by_nmae": {
+      "angle_deg": -45.0,
+      "first_weight": 0.7071067811865476,
+      "second_weight": -0.7071067811865476,
+      "nmae": 0.1617116726707667,
+      "mean_abs_z": 0.8872171069106645,
+      "median_abs_z": 0.7512081383637006,
+      "coverage_90": 0.88671875,
+      "admissible_normalization_side": true,
+      "meaningfully_compensated": true,
+      "beta_truth_abs_corr": 0.6909086840716689,
+      "headline_score": 1.4099301232701151
+    },
+    "best_admissible_by_headline_score": {
+      "angle_deg": -45.0,
+      "first_weight": 0.7071067811865476,
+      "second_weight": -0.7071067811865476,
+      "nmae": 0.1617116726707667,
+      "mean_abs_z": 0.8872171069106645,
+      "median_abs_z": 0.7512081383637006,
+      "coverage_90": 0.88671875,
+      "admissible_normalization_side": true,
+      "meaningfully_compensated": true,
+      "beta_truth_abs_corr": 0.6909086840716689,
+      "headline_score": 1.4099301232701151
+    },
+    "relaxed_best_by_nmae": {
+      "angle_deg": -89.0,
+      "first_weight": 0.0174524064372836,
+      "second_weight": -0.9998476951563913,
+      "nmae": 0.0632116400857356,
+      "mean_abs_z": 0.6054417649706589,
+      "median_abs_z": 0.5165539371923766,
+      "coverage_90": 0.9765625,
+      "admissible_normalization_side": false,
+      "meaningfully_compensated": false,
+      "beta_truth_abs_corr": 0.9998469335193221,
+      "headline_score": 1.1349517785219607
+    },
+    "angle_gap_current_to_best_compensated_deg": 0.0,
+    "best_admissible_by_nmae": {
+      "angle_deg": -45.0,
+      "nmae": 0.16171167267076664
+    }
+  },
+  "m_eff": {
+    "current_angle_deg": 79.56697526741044,
+    "current": {
+      "angle_deg": 79.56697526741044,
+      "first_weight": 0.18108603630572306,
+      "second_weight": 0.9834672579476565,
+      "nmae": 0.09480158619857713,
+      "mean_abs_z": 0.7748618845080082,
+      "median_abs_z": 0.6194719258066332,
+      "coverage_90": 0.90625
+    },
+    "best_by_nmae": {
+      "angle_deg": 76.0,
+      "first_weight": 0.24192189559966767,
+      "second_weight": 0.9702957262759965,
+      "nmae": 0.0940203598913537,
+      "mean_abs_z": 0.7973212332289783,
+      "median_abs_z": 0.6474406394525585,
+      "coverage_90": 0.89453125,
+      "simple_score": 0.9962994530116858
+    },
+    "best_by_simple_score": {
+      "angle_deg": 80.0,
+      "first_weight": 0.17364817766693041,
+      "second_weight": 0.984807753012208,
+      "nmae": 0.09500327789123698,
+      "mean_abs_z": 0.7718546168798119,
+      "median_abs_z": 0.6067528360008589,
+      "coverage_90": 0.90625,
+      "simple_score": 0.9743611726622858
+    },
+    "angle_gap_current_to_best_score_deg": 0.4330247325895584,
+    "precision_alignment_with_current": {
+      "median": 0.9949883121627423,
+      "mean": 0.955660828225205,
+      "p16": 0.9078219467747266,
+      "p84": 0.9995406878469691
+    },
+    "precision_axis_angle_deg": {
+      "median": 74.43292985255286,
+      "p16": 54.77426293122679,
+      "p84": 82.92636950783215
+    }
+  },
+  "interpretation_rule": "Definitions remain fixed unless the compensated phi_eff direction or mass-side precision alignment fails qualitatively.",
+  "adopted_weights_changed": false,
+  "scope": "Recheck the historical selection criteria using retained draws; not an independent validation or a change to trained targets."
+}

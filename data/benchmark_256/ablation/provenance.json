@@ -1,0 +1,11 @@
+{
+  "retrained": false,
+  "draws": 2048,
+  "seed": 20260604,
+  "target_names": [
+    "beta",
+    "phi_eff",
+    "m_eff"
+  ],
+  "selection": "All six archived summary-family settings retained, irrespective of result direction."
+}

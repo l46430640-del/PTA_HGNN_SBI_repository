@@ -1,0 +1,47 @@
+{
+  "settings": [
+    {
+      "setting": "full",
+      "feature_dim": 943,
+      "feature_blocks": "graph;global_population;residual;global_angular_head;anisotropy;angular_pair;angular_mode;directional_mode;frequency_conditionals;cross_block_bridge",
+      "n_train_all": 16384,
+      "n_external": 256
+    },
+    {
+      "setting": "no_explicit_frequency",
+      "feature_dim": 585,
+      "feature_blocks": "graph;global_population;residual;global_angular_head;anisotropy;angular_pair;cross_block_bridge",
+      "n_train_all": 16384,
+      "n_external": 256
+    },
+    {
+      "setting": "no_bright_tail_fourth",
+      "feature_dim": 940,
+      "feature_blocks": "graph;global_population;residual;global_angular_head;anisotropy;angular_pair;angular_mode;directional_mode;frequency_conditionals;bridge_without_shot_proxy",
+      "n_train_all": 16384,
+      "n_external": 256
+    },
+    {
+      "setting": "no_foreground_background_split",
+      "feature_dim": 812,
+      "feature_blocks": "graph;residual;anisotropy;angular_pair;angular_mode;directional_mode;frequency_conditionals;bridge_without_fg_bg_ratio",
+      "n_train_all": 16384,
+      "n_external": 256
+    },
+    {
+      "setting": "no_angular_pair_conditioning",
+      "feature_dim": 323,
+      "feature_blocks": "graph;global_population;residual;nonangular_bridge",
+      "n_train_all": 16384,
+      "n_external": 256
+    },
+    {
+      "setting": "common_process_only",
+      "feature_dim": 3,
+      "feature_blocks": "log10_A;gamma_cp;log10_Neff",
+      "n_train_all": 16384,
+      "n_external": 256
+    }
+  ],
+  "smoke": false
+}

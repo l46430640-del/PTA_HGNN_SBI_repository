@@ -1,0 +1,39 @@
+dataset_path: outputs/residual_v1_formal_v1/residual_v1_pilot_dataset.npz
+seed: 2026
+dataset_adapter:
+  kind: residual_v1_formal
+pair_feature_field: total_cross_power_pairs
+background_pair_feature_field: background_cross_power_pairs
+anisotropy_feature_field: anisotropy_contrast_per_frequency
+static_edge_feature_fields:
+  - hd_template_pairs
+  - edge_separation_deg
+  - edge_midpoint_direction
+global_feature_fields:
+  - split_foreground_power_total
+  - split_background_power_total
+  - split_foreground_fourth_total
+  - total_residual_rms_per_pulsar
+  - cadence_summary
+target_names:
+  - phi_star
+  - M_BH_max
+  - beta
+  - b_BH
+split:
+  train_fraction: 0.7
+  val_fraction: 0.1
+  shuffle: true
+model:
+  hidden_dim: 64
+  num_message_passing_steps: 2
+optimization:
+  batch_size: 256
+  max_epochs: 20
+  learning_rate: 0.001
+  weight_decay: 0.0001
+device: cuda
+output:
+  directory: outputs/hgnn_train_residual_formal_native
+  filename: hgnn_training_results.json
+  summary_filename: hgnn_training_summary.md

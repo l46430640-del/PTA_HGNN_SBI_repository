@@ -1,0 +1,29 @@
+dataset_path: outputs/residual_v1_formal_v1/residual_v1_pilot_dataset.npz
+seed: 2026
+dataset_adapter:
+  kind: residual_v1_formal
+features:
+  primary_field: total_cross_power_pairs
+  auxiliary_fields:
+    - hd_template_pairs
+    - edge_separation_deg
+    - anisotropy_contrast_per_frequency
+    - split_foreground_power_total
+    - split_background_power_total
+    - split_foreground_fourth_total
+    - total_residual_rms_per_pulsar
+    - cadence_summary
+targets:
+  names:
+    - phi_star
+    - M_BH_max
+    - beta
+    - b_BH
+split:
+  train_fraction: 0.7
+  val_fraction: 0.0
+  shuffle: true
+output:
+  directory: outputs/benchmark_residual_formal
+  filename: benchmark_results.json
+  summary_filename: benchmark_summary.md

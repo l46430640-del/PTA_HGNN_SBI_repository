@@ -1,0 +1,111 @@
+{
+  "rows": [
+    0,
+    7,
+    127,
+    255
+  ],
+  "status": "passed",
+  "fields": {
+    "core_parameters": {
+      "max_scaled_difference": 0.0,
+      "matches": true
+    },
+    "total_cross_power_pairs": {
+      "max_scaled_difference": 9.95996230438967e-10,
+      "matches": true
+    },
+    "background_cross_power_pairs": {
+      "max_scaled_difference": 2.1792303529193e-16,
+      "matches": true
+    },
+    "foreground_cross_power_pairs": {
+      "max_scaled_difference": 0.0,
+      "matches": true
+    },
+    "foreground_bridge_features": {
+      "max_scaled_difference": 3.091005125572851e-70,
+      "matches": true
+    },
+    "foreground_bridge_physical_summary": {
+      "max_scaled_difference": 5.0251354673823385e-70,
+      "matches": true
+    },
+    "angular_pair_features": {
+      "max_scaled_difference": 2.1792303529193e-16,
+      "matches": true
+    },
+    "angular_mode_features": {
+      "max_scaled_difference": 1.9034346419518684e-16,
+      "matches": true
+    },
+    "directional_mode_features": {
+      "max_scaled_difference": 2.220446049250313e-16,
+      "matches": true
+    },
+    "angular_physics_features": {
+      "max_scaled_difference": 7.228014967464398e-21,
+      "matches": true
+    },
+    "anisotropy_contrast_per_frequency": {
+      "max_scaled_difference": 1.449720898565531e-16,
+      "matches": true
+    },
+    "split_foreground_total": {
+      "max_scaled_difference": 6.706583230489041e-16,
+      "matches": true
+    },
+    "split_foreground_power_total": {
+      "max_scaled_difference": 4.135086945570282e-16,
+      "matches": true
+    },
+    "split_foreground_fourth_total": {
+      "max_scaled_difference": 2.4597424344524154e-16,
+      "matches": true
+    },
+    "split_background_total": {
+      "max_scaled_difference": 1.3352528631101872e-16,
+      "matches": true
+    },
+    "split_background_power_total": {
+      "max_scaled_difference": 4.651959727789483e-16,
+      "matches": true
+    },
+    "total_residual_rms_per_pulsar": {
+      "max_scaled_difference": 1.4960341748510748e-09,
+      "matches": true
+    },
+    "cadence_summary": {
+      "max_scaled_difference": 0.0,
+      "matches": true
+    },
+    "systematics_directional_mode_features": {
+      "max_scaled_difference": 7.736588618763945e-09,
+      "matches": true,
+      "excluded_columns": [
+        16,
+        17,
+        18
+      ],
+      "excluded_max_relative_difference": 0.11251413346024113
+    },
+    "systematics_observable_features": {
+      "max_scaled_difference": 1.355245438609145e-09,
+      "matches": true
+    },
+    "residual_node_features": {
+      "max_scaled_difference": 3.6053057111644233e-09,
+      "matches": true
+    },
+    "residual_native_series": {
+      "max_scaled_difference": 2.069471296407405e-08,
+      "matches": true
+    }
+  },
+  "source_raw_sha256": "eab72a30625616ae50cfab9f28df190405e50a5cc43e43fdc933a7a173588100",
+  "archived_background_normalization_applied": true,
+  "scaled_tolerance": 1e-07,
+  "roundoff_ratios": "Systematics directional columns 16--18 divide reconstructed amplitudes by a numerically zero residual of a six-mode fit to six pairs. They are recorded, not used to assess simulator equivalence. Frozen-model embedding and posterior checks are required separately.",
+  "previous_adapted_sha256": "a1c0484755a680136beaeef8eccdd6a4c2fa3ad9e454c2b2705c56553a48dba4",
+  "scope": "Replay the full simulator and adapter at four archived parameter/seed points, with RMS normalized to the same training length."
+}

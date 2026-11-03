@@ -1,0 +1,332 @@
+{
+  "context": {
+    "beta_mean": 2.45700237779348,
+    "beta_std": 0.3730124951395407,
+    "phi_mean": 128.60323739555594,
+    "phi_std": 41.58776130035485,
+    "logm_mean": 0.012881732355552022,
+    "logm_std": 0.13596012494704254
+  },
+  "retrained": false,
+  "coordinates_reselected": false,
+  "repeated_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261103,
+    "method": "Paired percentile bootstrap of evaluation rows; recompute each truth standard deviation in each resample.",
+    "scope": "Sensitivity within the existing evaluation design; excludes coordinate-selection and training uncertainty."
+  },
+  "full": {
+    "n": 256,
+    "draws_per_case": 2048,
+    "raw": {
+      "beta": {
+        "truth_scale": 0.4060168304484469,
+        "mae": 0.026215332539035196,
+        "nmae": 0.06456710799421855,
+        "hits90": 249,
+        "coverage90": 0.97265625
+      },
+      "phi_star": {
+        "truth_scale": 45.70058046888981,
+        "mae": 9.850057271696997,
+        "nmae": 0.21553462058107378,
+        "hits90": 216,
+        "coverage90": 0.84375
+      },
+      "ell_M": {
+        "truth_scale": 0.14644744267859705,
+        "mae": 0.01590358285292131,
+        "nmae": 0.108595838630138,
+        "hits90": 241,
+        "coverage90": 0.94140625
+      }
+    },
+    "raw_projected": {
+      "beta": {
+        "truth_scale": 0.4060168304484469,
+        "mae": 0.026215332539035196,
+        "nmae": 0.06456710799421855,
+        "hits90": 249,
+        "coverage90": 0.97265625
+      },
+      "phi_eff": {
+        "truth_scale": 1.0720356896623737,
+        "mae": 0.17374593193060484,
+        "nmae": 0.1620710332743906,
+        "hits90": 224,
+        "coverage90": 0.875
+      },
+      "m_eff": {
+        "truth_scale": 1.0686476286679207,
+        "mae": 0.10317121954563618,
+        "nmae": 0.09654372196964502,
+        "hits90": 230,
+        "coverage90": 0.8984375
+      }
+    },
+    "effective_direct": {
+      "beta": {
+        "truth_scale": 0.4060168304484469,
+        "mae": 0.034060340154131195,
+        "nmae": 0.08388898587408665,
+        "hits90": 253,
+        "coverage90": 0.98828125
+      },
+      "phi_eff": {
+        "truth_scale": 1.0720356896623737,
+        "mae": 0.16372951695772117,
+        "nmae": 0.15272767365542284,
+        "hits90": 223,
+        "coverage90": 0.87109375
+      },
+      "m_eff": {
+        "truth_scale": 1.0686476286679207,
+        "mae": 0.09652837675838408,
+        "nmae": 0.09032760113706292,
+        "hits90": 227,
+        "coverage90": 0.88671875
+      }
+    },
+    "within_raw_posterior": {
+      "phi_star_minus_m_eff": {
+        "difference": 0.11899089861142895,
+        "ci95": [
+          0.09225221810863561,
+          0.1483804367312722
+        ]
+      },
+      "ell_M_minus_m_eff": {
+        "difference": 0.012052116660493079,
+        "ci95": [
+          0.006547429283054405,
+          0.01727495342936818
+        ]
+      }
+    },
+    "projected_minus_direct": {
+      "beta": {
+        "difference": -0.019321877879868124,
+        "ci95": [
+          -0.027084166085768847,
+          -0.011830212020354612
+        ]
+      },
+      "phi_eff": {
+        "difference": 0.0093433596189679,
+        "ci95": [
+          7.560998466091692e-05,
+          0.01856536859599952
+        ]
+      },
+      "m_eff": {
+        "difference": 0.006216120832582064,
+        "ci95": [
+          -0.0005371473335090644,
+          0.012791182401365266
+        ]
+      }
+    }
+  },
+  "without_repeated_points": {
+    "n": 246,
+    "draws_per_case": 2048,
+    "raw": {
+      "beta": {
+        "truth_scale": 0.4112374352315339,
+        "mae": 0.0262930064779028,
+        "nmae": 0.0639363156787985,
+        "hits90": 239,
+        "coverage90": 0.9715447154471545
+      },
+      "phi_star": {
+        "truth_scale": 46.26621480755445,
+        "mae": 10.024368368451553,
+        "nmae": 0.21666713843239996,
+        "hits90": 207,
+        "coverage90": 0.8414634146341463
+      },
+      "ell_M": {
+        "truth_scale": 0.14828847788701446,
+        "mae": 0.016177459035620408,
+        "nmae": 0.1090945113614728,
+        "hits90": 231,
+        "coverage90": 0.9390243902439024
+      }
+    },
+    "raw_projected": {
+      "beta": {
+        "truth_scale": 0.4112374352315339,
+        "mae": 0.0262930064779028,
+        "nmae": 0.0639363156787985,
+        "hits90": 239,
+        "coverage90": 0.9715447154471545
+      },
+      "phi_eff": {
+        "truth_scale": 1.0852762607839164,
+        "mae": 0.17590220947077143,
+        "nmae": 0.1620805833748854,
+        "hits90": 215,
+        "coverage90": 0.8739837398373984
+      },
+      "m_eff": {
+        "truth_scale": 1.0819650511974934,
+        "mae": 0.1042856450323425,
+        "nmae": 0.09638540996950096,
+        "hits90": 222,
+        "coverage90": 0.9024390243902439
+      }
+    },
+    "effective_direct": {
+      "beta": {
+        "truth_scale": 0.4112374352315339,
+        "mae": 0.034295724664071735,
+        "nmae": 0.0833964073449749,
+        "hits90": 243,
+        "coverage90": 0.9878048780487805
+      },
+      "phi_eff": {
+        "truth_scale": 1.0852762607839164,
+        "mae": 0.16632958838589218,
+        "nmae": 0.15326013697724214,
+        "hits90": 214,
+        "coverage90": 0.8699186991869918
+      },
+      "m_eff": {
+        "truth_scale": 1.0819650511974934,
+        "mae": 0.09742523468924745,
+        "nmae": 0.09004471501313235,
+        "hits90": 219,
+        "coverage90": 0.8902439024390244
+      }
+    },
+    "within_raw_posterior": {
+      "phi_star_minus_m_eff": {
+        "difference": 0.12028172846289913,
+        "ci95": [
+          0.09292320049586328,
+          0.15003646153800684
+        ]
+      },
+      "ell_M_minus_m_eff": {
+        "difference": 0.012709101391971941,
+        "ci95": [
+          0.007184971442402159,
+          0.018175693863092104
+        ]
+      }
+    },
+    "projected_minus_direct": {
+      "beta": {
+        "difference": -0.019460091666176446,
+        "ci95": [
+          -0.027419463806747528,
+          -0.011551393729221327
+        ]
+      },
+      "phi_eff": {
+        "difference": 0.008820446397643428,
+        "ci95": [
+          -0.0007330178194120331,
+          0.018184174531788347
+        ]
+      },
+      "m_eff": {
+        "difference": 0.006340694956368631,
+        "ci95": [
+          -0.0006926240899915989,
+          0.013242303688303482
+        ]
+      }
+    }
+  },
+  "half_draws": {
+    "n": 256,
+    "draws_per_case": 1024,
+    "raw": {
+      "beta": {
+        "truth_scale": 0.4060168304484469,
+        "mae": 0.02614268828239901,
+        "nmae": 0.06438818867071182,
+        "hits90": 249,
+        "coverage90": 0.97265625
+      },
+      "phi_star": {
+        "truth_scale": 45.70058046888981,
+        "mae": 9.843737535607367,
+        "nmae": 0.21539633489575452,
+        "hits90": 218,
+        "coverage90": 0.8515625
+      },
+      "ell_M": {
+        "truth_scale": 0.14644744267859705,
+        "mae": 0.015934431589029338,
+        "nmae": 0.10880648577797336,
+        "hits90": 239,
+        "coverage90": 0.93359375
+      }
+    },
+    "raw_projected": {
+      "beta": {
+        "truth_scale": 0.4060168304484469,
+        "mae": 0.02614268828239901,
+        "nmae": 0.06438818867071182,
+        "hits90": 249,
+        "coverage90": 0.97265625
+      },
+      "phi_eff": {
+        "truth_scale": 1.0720356896623737,
+        "mae": 0.17360514732404708,
+        "nmae": 0.16193970872249802,
+        "hits90": 223,
+        "coverage90": 0.87109375
+      },
+      "m_eff": {
+        "truth_scale": 1.0686476286679207,
+        "mae": 0.10330041555398,
+        "nmae": 0.09666461870387054,
+        "hits90": 230,
+        "coverage90": 0.8984375
+      }
+    },
+    "effective_direct": {
+      "beta": {
+        "truth_scale": 0.4060168304484469,
+        "mae": 0.0340611710900254,
+        "nmae": 0.08389103242938162,
+        "hits90": 253,
+        "coverage90": 0.98828125
+      },
+      "phi_eff": {
+        "truth_scale": 1.0720356896623737,
+        "mae": 0.16342294988989886,
+        "nmae": 0.15244170643364233,
+        "hits90": 222,
+        "coverage90": 0.8671875
+      },
+      "m_eff": {
+        "truth_scale": 1.0686476286679207,
+        "mae": 0.09680593211332034,
+        "nmae": 0.09058732693206818,
+        "hits90": 227,
+        "coverage90": 0.88671875
+      }
+    }
+  },
+  "interpretation": {
+    "within_raw_posterior": "Recovery of the adopted mass combination versus individual raw parameters from one posterior.",
+    "projected_minus_direct": "Estimator comparison at the same target; all three targets retained, including increases in error.",
+    "half_draws": "Monte Carlo sensitivity using a subset of the retained draws, not an independent experiment."
+  }
+}

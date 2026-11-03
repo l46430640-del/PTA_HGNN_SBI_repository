@@ -1,0 +1,7 @@
+setting,feature_dim,feature_blocks,n_train_all,n_external
+full,943,graph;global_population;residual;global_angular_head;anisotropy;angular_pair;angular_mode;directional_mode;frequency_conditionals;cross_block_bridge,16384,256
+no_explicit_frequency,585,graph;global_population;residual;global_angular_head;anisotropy;angular_pair;cross_block_bridge,16384,256
+no_bright_tail_fourth,940,graph;global_population;residual;global_angular_head;anisotropy;angular_pair;angular_mode;directional_mode;frequency_conditionals;bridge_without_shot_proxy,16384,256
+no_foreground_background_split,812,graph;residual;anisotropy;angular_pair;angular_mode;directional_mode;frequency_conditionals;bridge_without_fg_bg_ratio,16384,256
+no_angular_pair_conditioning,323,graph;global_population;residual;nonangular_bridge,16384,256
+common_process_only,3,log10_A;gamma_cp;log10_Neff,16384,256

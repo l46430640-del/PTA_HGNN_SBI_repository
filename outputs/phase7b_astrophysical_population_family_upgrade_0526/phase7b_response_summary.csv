@@ -1,0 +1,40 @@
+family,label,category,counts_for_status,target,target_label,primary_metric,response_delta,expected_sign,observed_sign,sign_stable,low_value,high_value
+fiducial_catalog_matched,fiducial catalog,baseline,True,beta,$\beta$,gamma_cp,0.7460249902790785,1,1,True,3.7506565493206088,4.496681539599687
+fiducial_catalog_matched,fiducial catalog,baseline,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.2771531422163491,1,1,True,-33.97487409488333,-33.697720952666984
+fiducial_catalog_matched,fiducial catalog,baseline,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627773,1,1,True,0.009609902485315574,0.9980323799480929
+host_relation_scatter_low,host scatter low,host_relation,True,beta,$\beta$,gamma_cp,0.7460249902790825,1,1,True,3.750656549320617,4.4966815395997
+host_relation_scatter_low,host scatter low,host_relation,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.27715314221635623,1,1,True,-33.99777991289952,-33.72062677068316
+host_relation_scatter_low,host scatter low,host_relation,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9922409089396672,1,1,True,0.000104681840698706,0.9923455907803659
+host_relation_scatter_high,host scatter high,host_relation,True,beta,$\beta$,gamma_cp,0.7460249902790705,1,1,True,3.7506565493206203,4.496681539599691
+host_relation_scatter_high,host scatter high,host_relation,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.27715314221635623,1,1,True,-33.84742119301126,-33.5702680507949
+host_relation_scatter_high,host scatter high,host_relation,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.3821337665828499,1,1,True,0.6174475679765454,0.9995813345593954
+mass_ratio_broad_lowq,broad low-q,mass_ratio,True,beta,$\beta$,gamma_cp,0.7460249902790821,1,1,True,3.7506565493206185,4.496681539599701
+mass_ratio_broad_lowq,broad low-q,mass_ratio,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.2771531422163491,1,1,True,-34.43727569956642,-34.16012255735007
+mass_ratio_broad_lowq,broad low-q,mass_ratio,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627773,1,1,True,0.009609902485315574,0.9980323799480929
+mass_ratio_broad_highq,broad high-q,mass_ratio,True,beta,$\beta$,gamma_cp,0.7460249902790776,1,1,True,3.7506565493206097,4.496681539599687
+mass_ratio_broad_highq,broad high-q,mass_ratio,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.2771531422163491,1,1,True,-34.06184023717609,-33.78468709495974
+mass_ratio_broad_highq,broad high-q,mass_ratio,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627773,1,1,True,0.009609902485315586,0.9980323799480929
+eccentricity_turnover_mild,mild eccentric,eccentricity,True,beta,$\beta$,gamma_cp,0.7460249902790856,1,1,True,3.440786468310117,4.186811458589203
+eccentricity_turnover_mild,mild eccentric,eccentricity,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.3123272917362456,1,1,True,-34.15077977097968,-33.838452479243436
+eccentricity_turnover_mild,mild eccentric,eccentricity,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627773,1,1,True,0.009609902485315574,0.9980323799480929
+eccentricity_turnover_strong,strong eccentric,eccentricity,True,beta,$\beta$,gamma_cp,0.7460249902790799,1,1,True,3.1749696555783538,3.9209946458574336
+eccentricity_turnover_strong,strong eccentric,eccentricity,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.34454992964168696,1,1,True,-34.26612468146638,-33.92157475182469
+eccentricity_turnover_strong,strong eccentric,eccentricity,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627773,1,1,True,0.009609902485315572,0.9980323799480929
+environment_stellar,stellar hardening,environment,True,beta,$\beta$,gamma_cp,0.7460249902790892,1,1,True,3.4583184446370936,4.204343434916183
+environment_stellar,stellar hardening,environment,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.30672639332007634,1,1,True,-34.10967053853437,-33.80294414521429
+environment_stellar,stellar hardening,environment,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627774,1,1,True,0.009609902485315576,0.998032379948093
+environment_gas,gas hardening,environment,True,beta,$\beta$,gamma_cp,0.7460249902790794,1,1,True,3.907397291357462,4.653422281636542
+environment_gas,gas hardening,environment,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.2673823645780331,1,1,True,-33.96967946839451,-33.70229710381648
+environment_gas,gas hardening,environment,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627774,1,1,True,0.009609902485315572,0.998032379948093
+environment_gw,GW driven,environment,True,beta,$\beta$,gamma_cp,0.7460249902790785,1,1,True,3.7506565493206088,4.496681539599687
+environment_gw,GW driven,environment,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.2771531422163491,1,1,True,-33.97487409488333,-33.697720952666984
+environment_gw,GW driven,environment,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627773,1,1,True,0.009609902485315574,0.9980323799480929
+environment_mixed,mixed environment,environment,True,beta,$\beta$,gamma_cp,0.7460249902790812,1,1,True,3.7445571660946912,4.4905821563737724
+environment_mixed,mixed environment,environment,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.28042624803159555,1,1,True,-34.035858454454846,-33.75543220642325
+environment_mixed,mixed environment,environment,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627773,1,1,True,0.009609902485315576,0.9980323799480929
+redshift_delay_short,short delay,redshift_delay,True,beta,$\beta$,gamma_cp,0.7460249902790768,1,1,True,3.7506565493206008,4.4966815395996775
+redshift_delay_short,short delay,redshift_delay,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.2771531422163491,1,1,True,-34.00929010044696,-33.73213695823061
+redshift_delay_short,short delay,redshift_delay,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627774,1,1,True,0.009609902485315578,0.998032379948093
+redshift_delay_long,long delay,redshift_delay,True,beta,$\beta$,gamma_cp,0.7460249902790794,1,1,True,3.750656549320613,4.496681539599693
+redshift_delay_long,long delay,redshift_delay,True,phi_eff,$\phi_{\rm eff}$,log10_integrated_H2,0.27715314221635623,1,1,True,-33.926512463156534,-33.64935932094018
+redshift_delay_long,long delay,redshift_delay,True,m_eff,$m_{\rm eff}$,high_mass_H4_fraction,0.9884224774627774,1,1,True,0.009609902485315574,0.998032379948093

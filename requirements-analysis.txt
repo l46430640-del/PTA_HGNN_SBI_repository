@@ -1,0 +1,12 @@
+numpy==1.26.4
+scipy==1.16.3
+matplotlib==3.8.0
+PyYAML==6.0.1
+torch==2.5.1
+sbi==0.22.0
+nflows==0.14
+pyknos==0.16.0
+pyro-ppl==1.9.1
+scikit-learn==1.2.2
+corner==2.2.2
+pytest==7.4.0

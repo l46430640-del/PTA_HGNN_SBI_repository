@@ -1,0 +1,19 @@
+{
+  "source": "outputs/hgnn_train_residual_realism_wsl_16384_formal/adapted_dataset/adapted_benchmark_dataset.npz",
+  "n_context": 16384,
+  "mass_pivot_msun": 10000000000.0,
+  "beta_mean": 2.45700237779348,
+  "beta_std": 0.3730124951395407,
+  "phi_star_mean": 128.60323739555594,
+  "phi_star_std": 41.58776130035485,
+  "ell_M_mean": 0.012881732355552022,
+  "ell_M_std": 0.13596012494704254,
+  "phi_eff_weights": {
+    "phi_star": 0.7071067811865475,
+    "beta": -0.7071067811865475
+  },
+  "m_eff_weights": {
+    "phi_star": 0.181,
+    "ell_M": 0.983
+  }
+}

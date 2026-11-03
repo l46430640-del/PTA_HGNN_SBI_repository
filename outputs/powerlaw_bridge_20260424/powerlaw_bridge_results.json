@@ -1,0 +1,342 @@
+{
+  "source_config_path": "configs/prototype.yaml",
+  "frequency_reference": {
+    "f_yr_hz": 3.168808781402895e-08,
+    "note": "A is extrapolated to 1/yr from the implemented low-frequency grid."
+  },
+  "bridge_formulae": {
+    "h_c": "h_c(f) = A * (f/f_yr)^alpha",
+    "gamma_cp": "gamma_cp = 3 - 2*alpha",
+    "moment_convention": "h_c^2(f) is identified with the implemented second strain moment per frequency for this local bridge."
+  },
+  "baseline": {
+    "population": {
+      "beta": 2.6666666667,
+      "phi_star": 120.0,
+      "M_BH_max": 10000000000.0
+    },
+    "powerlaw": {
+      "A": 8.543741257706259e-19,
+      "log10_A": -18.06835191247515,
+      "alpha": -0.6666666666833225,
+      "gamma_cp": 4.333333333366645,
+      "rms_log_residual": 8.702335715267317e-15,
+      "n_frequency_bins": 4
+    },
+    "frequency_hz": [
+      1e-09,
+      2e-09,
+      4.000000000000001e-09,
+      8e-09
+    ],
+    "h_c": [
+      8.555500929758147e-18,
+      5.389627856836446e-18,
+      3.395252793924789e-18,
+      2.1388752323654077e-18
+    ]
+  },
+  "scans": {
+    "beta": [
+      {
+        "beta": 2.0,
+        "powerlaw": {
+          "A": 2.5550897619908217e-18,
+          "log10_A": -17.59259383820929,
+          "alpha": -0.33333333333333304,
+          "gamma_cp": 3.666666666666666,
+          "rms_log_residual": 1.0658141036401503e-14,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "beta": 2.2222222222222223,
+        "powerlaw": {
+          "A": 1.7796856699951732e-18,
+          "log10_A": -17.749656696478358,
+          "alpha": -0.44444444444443,
+          "gamma_cp": 3.88888888888886,
+          "rms_log_residual": 1.6663704229186144e-14,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "beta": 2.4444444444444446,
+        "powerlaw": {
+          "A": 1.2349834130027434e-18,
+          "log10_A": -17.908338875351486,
+          "alpha": -0.5555555555555524,
+          "gamma_cp": 4.1111111111111045,
+          "rms_log_residual": 6.153480596427404e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "beta": 2.666666666666667,
+        "powerlaw": {
+          "A": 8.543741258180138e-19,
+          "log10_A": -18.068351912451064,
+          "alpha": -0.6666666666666591,
+          "gamma_cp": 4.333333333333318,
+          "rms_log_residual": 8.702335715267317e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "beta": 2.888888888888889,
+        "powerlaw": {
+          "A": 5.89575009701822e-19,
+          "log10_A": -18.229460933185997,
+          "alpha": -0.7777777777777684,
+          "gamma_cp": 4.555555555555537,
+          "rms_log_residual": 1.0048591735576161e-14,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "beta": 3.111111111111111,
+        "powerlaw": {
+          "A": 4.0599889395904857e-19,
+          "log10_A": -18.39147514954629,
+          "alpha": -0.8888888888888931,
+          "gamma_cp": 4.777777777777786,
+          "rms_log_residual": 2.1316282072803006e-14,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "beta": 3.3333333333333335,
+        "powerlaw": {
+          "A": 2.791004147299743e-19,
+          "log10_A": -18.554239518169894,
+          "alpha": -0.999999999999989,
+          "gamma_cp": 4.999999999999978,
+          "rms_log_residual": 1.1234667099445444e-14,
+          "n_frequency_bins": 4
+        }
+      }
+    ],
+    "phi_eff": [
+      {
+        "delta_phi_eff": -1.0,
+        "phi_star": 87.68480964628651,
+        "beta": 2.9537639207859656,
+        "powerlaw": {
+          "A": 4.520626426675884e-19,
+          "log10_A": -18.344801380498694,
+          "alpha": -0.8102152937263069,
+          "gamma_cp": 4.6204305874526135,
+          "rms_log_residual": 8.702335715267317e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_phi_eff": -0.6666666666666667,
+        "phi_star": 98.456539764191,
+        "beta": 2.8580648360906435,
+        "powerlaw": {
+          "A": 5.623100703968429e-19,
+          "log10_A": -18.250024138652044,
+          "alpha": -0.7623657513786533,
+          "gamma_cp": 4.524731502757307,
+          "rms_log_residual": 6.153480596427404e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_phi_eff": -0.33333333333333337,
+        "phi_star": 109.2282698820955,
+        "beta": 2.762365751395322,
+        "powerlaw": {
+          "A": 6.94970470717205e-19,
+          "log10_A": -18.15803364818258,
+          "alpha": -0.7145162090309891,
+          "gamma_cp": 4.429032418061978,
+          "rms_log_residual": 6.153480596427404e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_phi_eff": 0.0,
+        "phi_star": 120.0,
+        "beta": 2.6666666667,
+        "powerlaw": {
+          "A": 8.543741257706259e-19,
+          "log10_A": -18.06835191247515,
+          "alpha": -0.6666666666833225,
+          "gamma_cp": 4.333333333366645,
+          "rms_log_residual": 8.702335715267317e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_phi_eff": 0.33333333333333326,
+        "phi_star": 130.7717301179045,
+        "beta": 2.5709675820046782,
+        "powerlaw": {
+          "A": 1.0456114628883057e-18,
+          "log10_A": -17.980629664293378,
+          "alpha": -0.6188171243356602,
+          "gamma_cp": 4.23763424867132,
+          "rms_log_residual": 1.1783018260144473e-14,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_phi_eff": 0.6666666666666665,
+        "phi_star": 141.543460235809,
+        "beta": 2.475268497309356,
+        "powerlaw": {
+          "A": 1.274658748824697e-18,
+          "log10_A": -17.89460606882932,
+          "alpha": -0.5709675819880051,
+          "gamma_cp": 4.14193516397601,
+          "rms_log_residual": 1.464821375527116e-14,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_phi_eff": 1.0,
+        "phi_star": 152.3151903537135,
+        "beta": 2.3795694126140345,
+        "powerlaw": {
+          "A": 1.5485195633998668e-18,
+          "log10_A": -17.810083303563285,
+          "alpha": -0.5231180396403458,
+          "gamma_cp": 4.046236079280692,
+          "rms_log_residual": 7.944109290391274e-15,
+          "n_frequency_bins": 4
+        }
+      }
+    ],
+    "m_eff": [
+      {
+        "delta_m_eff": -1.0,
+        "phi_star": 111.724263026018,
+        "M_BH_max": 7177508824.44129,
+        "log10_M_BH_max_over_1e10": -0.14402626488456652,
+        "powerlaw": {
+          "A": 7.477804370292449e-19,
+          "log10_A": -18.126225900777655,
+          "alpha": -0.666666666683328,
+          "gamma_cp": 4.333333333366656,
+          "rms_log_residual": 6.153480596427404e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_m_eff": -0.6666666666666667,
+        "phi_star": 114.48284201734533,
+        "M_BH_max": 8016457419.127215,
+        "log10_M_BH_max_over_1e10": -0.09601750992304432,
+        "powerlaw": {
+          "A": 7.859073359420832e-19,
+          "log10_A": -18.10462865734663,
+          "alpha": -0.666666666683323,
+          "gamma_cp": 4.333333333366646,
+          "rms_log_residual": 1.1783018260144473e-14,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_m_eff": -0.33333333333333337,
+        "phi_star": 117.24142100867266,
+        "M_BH_max": 8953467160.33918,
+        "log10_M_BH_max_over_1e10": -0.04800875496152217,
+        "powerlaw": {
+          "A": 8.201143621114456e-19,
+          "log10_A": -18.086125582529885,
+          "alpha": -0.6666666666833262,
+          "gamma_cp": 4.333333333366652,
+          "rms_log_residual": 6.153480596427404e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_m_eff": 0.0,
+        "phi_star": 120.0,
+        "M_BH_max": 10000000000.0,
+        "log10_M_BH_max_over_1e10": -1.734723475976807e-18,
+        "powerlaw": {
+          "A": 8.543741257706259e-19,
+          "log10_A": -18.06835191247515,
+          "alpha": -0.6666666666833225,
+          "gamma_cp": 4.333333333366645,
+          "rms_log_residual": 8.702335715267317e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_m_eff": 0.33333333333333326,
+        "phi_star": 122.75857899132734,
+        "M_BH_max": 11168857629.027338,
+        "log10_M_BH_max_over_1e10": 0.04800875496152214,
+        "powerlaw": {
+          "A": 9.04881273332863e-19,
+          "log10_A": -18.043408399489724,
+          "alpha": -0.6666666666833188,
+          "gamma_cp": 4.333333333366637,
+          "rms_log_residual": 1.3759600911837627e-14,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_m_eff": 0.6666666666666665,
+        "phi_star": 125.51715798265467,
+        "M_BH_max": 12474338073.748219,
+        "log10_M_BH_max_over_1e10": 0.09601750992304431,
+        "powerlaw": {
+          "A": 1.0148164672679653e-18,
+          "log10_A": -17.993612494164548,
+          "alpha": -0.6666666666833237,
+          "gamma_cp": 4.333333333366648,
+          "rms_log_residual": 8.702335715267317e-15,
+          "n_frequency_bins": 4
+        }
+      },
+      {
+        "delta_m_eff": 1.0,
+        "phi_star": 128.275736973982,
+        "M_BH_max": 13932410596.2049,
+        "log10_M_BH_max_over_1e10": 0.1440262648845665,
+        "powerlaw": {
+          "A": 1.2481577698765855e-18,
+          "log10_A": -17.90373051540986,
+          "alpha": -0.6666666666833303,
+          "gamma_cp": 4.33333333336666,
+          "rms_log_residual": 1.8115356374411762e-14,
+          "n_frequency_bins": 4
+        }
+      }
+    ]
+  },
+  "response_derivatives": {
+    "beta": {
+      "d_log10_A_dx": -0.721558286333388,
+      "d_alpha_dx": -0.4999999999999998,
+      "d_gamma_cp_dx": 0.9999999999999987,
+      "log10_A_span": 0.9616456799606041,
+      "alpha_span": 0.666666666666656,
+      "gamma_cp_span": 1.3333333333333117
+    },
+    "phi_eff": {
+      "d_log10_A_dx": 0.26704225225081285,
+      "d_alpha_dx": 0.14354862704298324,
+      "d_gamma_cp_dx": -0.2870972540859671,
+      "log10_A_span": 0.534718076935409,
+      "alpha_span": 0.2870972540859611,
+      "gamma_cp_span": 0.5741945081719217
+    },
+    "m_eff": {
+      "d_log10_A_dx": 0.09988239273297304,
+      "d_alpha_dx": 0.0,
+      "d_gamma_cp_dx": -5.035498325101892e-16,
+      "log10_A_span": 0.22249538536779667,
+      "alpha_span": 1.1546319456101628e-14,
+      "gamma_cp_span": 2.3092638912203256e-14
+    }
+  },
+  "phi_eff_definition": "phi_eff = 0.707 * z(phi_star) -0.707 * z(beta)",
+  "main_reading": "beta maps most directly onto the spectral-index/gamma_cp direction, while phi_eff and m_eff mainly move the effective amplitude side of the power-law bridge; m_eff also carries bright-source heavy-tail physics that a single power-law amplitude cannot fully represent.",
+  "scope": "local forward-response bridge to PTA power-law language; not a replacement for the SMBHB population model"
+}

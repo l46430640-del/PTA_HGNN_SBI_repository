@@ -1,0 +1,13 @@
+{
+  "status": "archived_model_input_convention_recovered",
+  "training_epoch_count": 491,
+  "sky_pixels": 192,
+  "background_power_factor": 0.06544984694978735,
+  "background_residual_factor": 0.2558316769866221,
+  "rationale": "The retained models were trained on the historical residual-v1 background normalization. Its documented sky-area factor is reproduced for new model inputs, with foreground moments and noise unchanged.",
+  "diagnostic_only_inputs": [
+    "evaluation_256.npz",
+    "main_refresh.json"
+  ],
+  "inference_input": "data/evaluation_design/evaluation_inputs.npz"
+}

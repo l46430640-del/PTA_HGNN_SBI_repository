@@ -1,0 +1,292 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "family": "fiducial_catalog_matched",
+      "category": "baseline",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -19.0,
+      "angle_drift_deg": 26.0,
+      "best_score": 0.30863369109292904,
+      "fixed_score": 0.2771531422163491
+    },
+    {
+      "family": "fiducial_catalog_matched",
+      "category": "baseline",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "host_relation_scatter_low",
+      "category": "host_relation",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -19.0,
+      "angle_drift_deg": 26.0,
+      "best_score": 0.30863369109292904,
+      "fixed_score": 0.27715314221635623
+    },
+    {
+      "family": "host_relation_scatter_low",
+      "category": "host_relation",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9927084367922833,
+      "fixed_score": 0.9922927929648621
+    },
+    {
+      "family": "host_relation_scatter_high",
+      "category": "host_relation",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -19.0,
+      "angle_drift_deg": 26.0,
+      "best_score": 0.30863369109292904,
+      "fixed_score": 0.27715314221635623
+    },
+    {
+      "family": "host_relation_scatter_high",
+      "category": "host_relation",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.4082811956482354,
+      "fixed_score": 0.3848969163112226
+    },
+    {
+      "family": "mass_ratio_broad_lowq",
+      "category": "mass_ratio",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -19.0,
+      "angle_drift_deg": 26.0,
+      "best_score": 0.30863369109292904,
+      "fixed_score": 0.2771531422163491
+    },
+    {
+      "family": "mass_ratio_broad_lowq",
+      "category": "mass_ratio",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "mass_ratio_broad_highq",
+      "category": "mass_ratio",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -19.0,
+      "angle_drift_deg": 26.0,
+      "best_score": 0.30863369109292904,
+      "fixed_score": 0.2771531422163491
+    },
+    {
+      "family": "mass_ratio_broad_highq",
+      "category": "mass_ratio",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404223,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "eccentricity_turnover_mild",
+      "category": "eccentricity",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -27.0,
+      "angle_drift_deg": 18.0,
+      "best_score": 0.32805778420653553,
+      "fixed_score": 0.3123272917362456
+    },
+    {
+      "family": "eccentricity_turnover_mild",
+      "category": "eccentricity",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "eccentricity_turnover_strong",
+      "category": "eccentricity",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -34.0,
+      "angle_drift_deg": 11.0,
+      "best_score": 0.3511712557136022,
+      "fixed_score": 0.34454992964168696
+    },
+    {
+      "family": "eccentricity_turnover_strong",
+      "category": "eccentricity",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404223,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "environment_stellar",
+      "category": "environment",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -26.0,
+      "angle_drift_deg": 19.0,
+      "best_score": 0.3245278147364985,
+      "fixed_score": 0.30672639332007634
+    },
+    {
+      "family": "environment_stellar",
+      "category": "environment",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "environment_gas",
+      "category": "environment",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -16.0,
+      "angle_drift_deg": 29.0,
+      "best_score": 0.30444525950311885,
+      "fixed_score": 0.2673823645780331
+    },
+    {
+      "family": "environment_gas",
+      "category": "environment",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118479
+    },
+    {
+      "family": "environment_gw",
+      "category": "environment",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -19.0,
+      "angle_drift_deg": 26.0,
+      "best_score": 0.30863369109292904,
+      "fixed_score": 0.2771531422163491
+    },
+    {
+      "family": "environment_gw",
+      "category": "environment",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "environment_mixed",
+      "category": "environment",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -20.0,
+      "angle_drift_deg": 25.0,
+      "best_score": 0.31015005621362945,
+      "fixed_score": 0.28042624803159555
+    },
+    {
+      "family": "environment_mixed",
+      "category": "environment",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "redshift_delay_short",
+      "category": "redshift_delay",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -19.0,
+      "angle_drift_deg": 26.0,
+      "best_score": 0.30863369109292904,
+      "fixed_score": 0.2771531422163491
+    },
+    {
+      "family": "redshift_delay_short",
+      "category": "redshift_delay",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118478
+    },
+    {
+      "family": "redshift_delay_long",
+      "category": "redshift_delay",
+      "plane": "phi",
+      "metric": "log10_integrated_H2",
+      "fixed_angle_deg": -45.0,
+      "best_angle_deg": -19.0,
+      "angle_drift_deg": 26.0,
+      "best_score": 0.30863369109292194,
+      "fixed_score": 0.27715314221635623
+    },
+    {
+      "family": "redshift_delay_long",
+      "category": "redshift_delay",
+      "plane": "mass",
+      "metric": "high_mass_H4_fraction",
+      "fixed_angle_deg": 79.56697526741044,
+      "best_angle_deg": 89.0,
+      "angle_drift_deg": 9.433024732589558,
+      "best_score": 0.9899440882404222,
+      "fixed_score": 0.9885964081118477
+    }
+  ],
+  "definition_policy": "fixed coordinates; scans document stability only"
+}

@@ -1,0 +1,4 @@
+target,metric,reference_delta,higher_resolution_delta,relative_delta_difference,passes_sign_stability
+beta,high_frequency_fraction,-3.961349523446802,-3.6020499562141772,0.09070130396370464,True
+phi_eff,integrated_strain_power,0.7020013239338012,0.7110370321247985,0.012871354914779866,True
+m_eff,bright_source_dominance,0.40475908751792156,2.078401613901638,4.1349103157804015,True

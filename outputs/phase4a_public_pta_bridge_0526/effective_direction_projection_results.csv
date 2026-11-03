@@ -1,0 +1,4 @@
+target,d_log10_A,d_gamma_cp,bridge_vector_norm,amplitude_component_abs,spectral_component_abs,unit_amplitude_alignment,unit_spectral_alignment,bridge_reading
+beta,-0.721558286333388,0.9999999999999987,1.2331449065606088,1.0,1.0,0.5851366554689034,0.8109347041696181,dominant power-law spectral response
+phi_eff,0.26704225225081285,-0.2870972540859671,0.392092333246761,0.37009103395900705,0.2870972540859675,0.6810698134277249,0.7322184846325065,amplitude-side response with beta compensation
+m_eff,0.09988239273297304,-5.035498325101892e-16,0.09988239273297304,0.13842595203296368,5.035498325101899e-16,1.0,5.041427410098056e-15,weak in single power-law slope; finite-source moment complement required

@@ -1,0 +1,5 @@
+product,status,title,doi,file_count,file_statuses
+nanograv_timing,metadata_ok,The NANOGrav 15-Year Data Set,10.5281/zenodo.16051178,1,skipped_too_large
+nanograv_free_spectra_kde,metadata_ok,KDE Representations of the Gravitational Wave Background Free Spectra Present in the NANOGrav 15-Year Dataset,10.5281/zenodo.8060824,1,cached
+nanograv_sensitivity_curves,metadata_ok,Noise Spectra and Stochastic Background Sensitivity Curve for the NG15-year Dataset,10.5281/zenodo.8092346,1,cached
+local_nanograv15_timing_release,missing_local_timing_release,local extracted NANOGrav 15-year timing release,10.5281/zenodo.16051178,0,local

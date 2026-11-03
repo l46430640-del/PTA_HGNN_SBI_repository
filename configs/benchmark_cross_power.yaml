@@ -1,0 +1,24 @@
+dataset_path: outputs/hgnn_v1/hgnn_v1_dataset.npz
+seed: 2026
+dataset_adapter: {}
+features:
+  primary_field: total_cross_power_pairs
+  auxiliary_fields:
+    - hd_template_pairs
+    - edge_separation_deg
+targets:
+  names:
+    - phi_star
+    - epsilon0
+    - M_BH_max
+    - beta
+    - gamma
+    - b_BH
+split:
+  train_fraction: 0.7
+  val_fraction: 0.0
+  shuffle: true
+output:
+  directory: outputs/benchmark_cross_power
+  filename: benchmark_results.json
+  summary_filename: benchmark_summary.md

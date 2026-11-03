@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "n_shared_cases": 10,
+  "numeric_sample_fields": {
+    "core_parameters": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "total_cross_power_pairs": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "background_cross_power_pairs": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "foreground_cross_power_pairs": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "foreground_bridge_features": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "foreground_bridge_physical_summary": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "angular_pair_features": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "angular_mode_features": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "directional_mode_features": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "angular_physics_features": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "anisotropy_contrast_per_frequency": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "split_foreground_total": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "split_foreground_power_total": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "split_foreground_fourth_total": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "split_background_total": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "split_background_power_total": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "total_residual_rms_per_pulsar": {
+      "old_max_relative_difference": 0.051596812402859904,
+      "fixed_max_relative_difference": 1.2254493784554591e-16
+    },
+    "cadence_summary": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "systematics_directional_mode_features": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "systematics_observable_features": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    },
+    "residual_node_features": {
+      "old_max_relative_difference": 1.8449887582918155e-08,
+      "fixed_max_relative_difference": 7.351672024775266e-16
+    },
+    "residual_native_series": {
+      "old_max_relative_difference": 0.0,
+      "fixed_max_relative_difference": 0.0
+    }
+  },
+  "valid_observation_times_and_residuals_identical": true,
+  "previous_evaluation_epoch_count": 444,
+  "fixed_training_epoch_count": 491,
+  "evaluation_feature_scale": 0.9509347957370058,
+  "corrected_fields": [
+    "total_residual_rms_per_pulsar",
+    "residual_node_features"
+  ],
+  "node_feature_columns": [
+    0,
+    1
+  ]
+}

@@ -1,0 +1,214 @@
+seed: 12345
+cosmology:
+  backend: flat_lcdm
+  h: 0.67
+  omega_m: 0.315
+  omega_b: 0.049
+  sigma8: 0.81
+  n_s: 0.965
+frequency:
+  min_hz: 1.0e-9
+  max_hz: 8.0e-9
+  n_bins: 4
+redshift:
+  min_z: 0.1
+  max_z: 1.2
+  n_bins: 3
+mass:
+  min_msun: 1.0e8
+  max_msun: 3.0e10
+  n_bins: 4
+sky:
+  nside: 4
+  use_healpy_if_available: true
+lss:
+  amplitude: 0.9
+  ell_max: 12
+  power_spectrum_backend: analytic_linear
+  shell_correlation_width: 1.0
+  min_k_mpc: 1.0e-3
+  max_k_mpc: 1.0
+  shot_noise_fraction: 0.02
+population:
+  phi_star: 120.0
+  epsilon0: 0.15
+  M_BH_max: 1.0e10
+  beta: 2.6666666667
+  gamma: 1.0
+  b_BH: 1.2
+  chirp_mass_fraction: 0.4352752816
+  merger_rate_turnover_z: 1.6
+split:
+  foreground_threshold: 0.008
+  effective_source_count_threshold: 2.0
+background:
+  gaussian_fraction: 0.1
+pulsar_distance:
+  distribution: uniform
+  min_kpc: 0.8
+  max_kpc: 3.5
+observation:
+  start_mjd: 53000.0
+  end_mjd: 57000.0
+  mean_cadence_days: 21.0
+  cadence_jitter_fraction: 0.2
+  seasonal_gap_start_day: 180.0
+  seasonal_gap_duration_days: 45.0
+  min_observations: 32
+  radio_band_centers_mhz: [700.0, 1400.0, 3100.0]
+  radio_band_width_fraction: 0.12
+  multi_band_epoch_fraction: 0.55
+  max_bands_per_epoch: 2
+  interband_offset_days: 1.5
+residual_basis:
+  n_frequencies: 20
+timing_model:
+  polynomial_order: 2
+  reference_time: center
+  projector_rcond: 1.0e-12
+  fit_annual_terms: true
+  fit_position_error_terms: true
+  fit_proper_motion_terms: true
+  fit_parallax_terms: true
+  fit_spin_second_derivative_terms: true
+  fit_binary_orbital_terms: true
+  fit_binary_eccentric_harmonic_terms: true
+  fit_binary_period_drift_terms: true
+  fit_binary_shapiro_harmonic_terms: true
+  fit_dm_polynomial: true
+  dm_polynomial_order: 2
+  fit_dm_annual_terms: true
+  dm_reference_frequency_mhz: 1400.0
+  heterogeneous_timing_complexity: true
+  proper_motion_min_span_years: 3.0
+  parallax_min_span_years: 1.5
+  spin_second_derivative_min_span_years: 6.0
+  binary_min_span_years: 0.75
+  binary_period_drift_min_span_years: 2.0
+  binary_period_min_days: 20.0
+  binary_period_max_days: 400.0
+  parallax_geometry_floor: 0.15
+  dm_annual_min_band_count: 2
+  joint_array_fit_enabled: true
+  fit_global_clock_annual_terms: true
+  fit_global_ephemeris_annual_terms: true
+  fit_weight_frequency_power: 1.0
+  fit_weight_cadence_power: 0.5
+  fit_weight_band_power: 0.5
+  fit_weight_white_noise_power: 1.0
+  prior_strength: 0.0
+  astrometric_correlation_strength: 0.35
+  binary_correlation_strength: 0.25
+  model_mismatch_enabled: true
+  mismatch_drop_position_probability: 0.10
+  mismatch_drop_proper_motion_probability: 0.20
+  mismatch_drop_parallax_probability: 0.15
+  mismatch_drop_spin_second_derivative_probability: 0.10
+  mismatch_drop_binary_probability: 0.15
+  mismatch_drop_dm_annual_probability: 0.25
+  mismatch_phase_bias_radians: 0.25
+  mismatch_astrometric_phase_bias_radians: 0.18
+  mismatch_astrometric_frequency_bias_fraction: 0.03
+  mismatch_astrometric_mix_fraction: 0.10
+  mismatch_dm_frequency_bias_fraction: 0.08
+  mismatch_binary_period_bias_fraction: 0.12
+  mismatch_binary_drift_bias_fraction: 0.15
+  mismatch_binary_shapiro_bias_fraction: 0.20
+  mismatch_prior_relaxation_factor: 12.0
+white_noise:
+  sigma_toa: 3.0e-7
+  efac: 1.0
+  equad: 8.0e-8
+red_noise:
+  A_red: 3.0e-14
+  gamma_red: 4.0
+  n_red_modes: 20
+dm_noise:
+  enabled: true
+  A_dm: 1.0e-14
+  gamma_dm: 2.5
+  n_dm_modes: 20
+  A_dm_slow: 7.0e-15
+  gamma_dm_slow: 3.4
+  n_dm_modes_slow: 8
+  A_dm_fast: 5.0e-15
+  gamma_dm_fast: 1.6
+  n_dm_modes_fast: 12
+  reference_frequency_mhz: 1400.0
+  A_dm_log10_scatter: 0.25
+  gamma_dm_scatter: 0.30
+  solar_wind_enabled: true
+  solar_wind_amplitude_seconds: 1.5e-7
+  solar_wind_phase_scatter_days: 20.0
+  solar_wind_harmonic_ratio: 0.35
+  dm_event_rate_per_year: 0.25
+  dm_event_amplitude_seconds: 3.0e-7
+  dm_event_duration_days: 50.0
+  dm_jump_rate_per_year: 0.12
+  dm_jump_amplitude_seconds: 2.0e-7
+output:
+  directory: outputs
+  filename: prototype_output.json
+common_mode_systematics:
+  clock_enabled: true
+  clock_A_red: 1.0e-14
+  clock_gamma_red: 4.333333333333333
+  clock_n_modes: 20
+  ephemeris_enabled: true
+  ephemeris_A_red: 8.0e-15
+  ephemeris_gamma_red: 4.333333333333333
+  ephemeris_n_modes: 20
+  ephemeris_velocity_A_red: 6.0e-15
+  ephemeris_velocity_gamma_red: 4.333333333333333
+  ephemeris_velocity_n_modes: 12
+  ephemeris_acceleration_A_red: 3.0e-15
+  ephemeris_acceleration_gamma_red: 4.333333333333333
+  ephemeris_acceleration_n_modes: 8
+  ephemeris_orbital_amplitude_seconds: 8.0e-8
+  ephemeris_orbital_harmonic_ratio: 0.35
+  ephemeris_jupiter_amplitude_seconds: 6.0e-8
+  ephemeris_saturn_amplitude_seconds: 3.5e-8
+  ephemeris_uranus_amplitude_seconds: 2.5e-8
+  ephemeris_neptune_amplitude_seconds: 2.0e-8
+  ephemeris_ssb_breathing_amplitude_seconds: 3.0e-8
+  ephemeris_planet_phase_scatter_radians: 0.6
+  ephemeris_planet_harmonic_ratio: 0.25
+  backend_enabled: true
+  backend_A_red: 7.0e-15
+  backend_gamma_red: 3.5
+  backend_n_modes: 16
+  backend_step_amplitude_seconds: 1.2e-7
+  backend_drift_amplitude_seconds: 8.0e-8
+  backend_segment_drift_amplitude_seconds: 7.0e-8
+  backend_band_event_amplitude_seconds: 8.0e-8
+  backend_switch_rate_per_year: 0.3
+  backend_band_scaling_power: 1.2
+  backend_crossband_coupling_fraction: 0.2
+  backend_history_regularization_years: 0.8
+  band_common_chromatic_enabled: true
+  band_common_chromatic_amplitude_seconds: 6.0e-8
+  band_common_chromatic_spectral_index: 2.0
+  visibility_sky_power: 1.0
+  visibility_cadence_power: 0.5
+  visibility_band_power: 1.0
+  visibility_span_power: 0.6
+  visibility_band_occupancy_power: 0.8
+  visibility_sampling_irregularity_power: 0.7
+  visibility_floor: 0.25
+pulsars:
+  - name: J0030+0451
+    lon_deg: 15.0
+    lat_deg: 4.5
+    distance_kpc: 1.1
+  - name: J0437-4715
+    lon_deg: 69.3
+    lat_deg: -47.3
+    distance_kpc: 0.16
+  - name: J1713+0747
+    lon_deg: 258.0
+    lat_deg: 7.8
+    distance_kpc: 1.2
+  - name: J1909-3744
+    lon_deg: 287.4
+    lat_deg: -37.7
+    distance_kpc: 1.14

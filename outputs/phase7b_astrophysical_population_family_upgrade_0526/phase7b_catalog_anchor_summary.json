@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "host_anchor": {
+    "status": "literature_proxy",
+    "log10_mbh_median": 8.7,
+    "log10_mbh_p95": 10.0,
+    "host_scatter_dex": 0.35,
+    "catalog_mbhmax_scale": 1.0,
+    "tng_probe": null
+  },
+  "rows": [
+    {
+      "source": "NANOGrav 15-year SMBHB population constraints",
+      "url": "https://arxiv.org/abs/2306.16220",
+      "role": "observational population-model comparison anchor",
+      "quantity": "observed low-frequency GWB shape and SMBHB population-model motivation",
+      "value": "used qualitatively for family selection"
+    },
+    {
+      "source": "IllustrisTNG public group catalog field specification",
+      "url": "https://www.tng-project.org/data/docs/specifications/",
+      "role": "host/BH mass catalog-field anchor",
+      "quantity": "Subhalo stellar mass and BH mass fields",
+      "value": "API subset attempted; literature proxy used when compact data are unavailable"
+    },
+    {
+      "source": "literature-calibrated proxy table",
+      "url": "local fallback",
+      "role": "compact host/BH distribution proxy",
+      "quantity": "log10_MBH_median, log10_MBH_p95, host_scatter_dex",
+      "value": "8.7, 10.0, 0.35"
+    },
+    {
+      "source": "phase7b_catalog_summary",
+      "url": "",
+      "role": "computed anchor",
+      "quantity": "status",
+      "value": "literature_proxy"
+    }
+  ]
+}

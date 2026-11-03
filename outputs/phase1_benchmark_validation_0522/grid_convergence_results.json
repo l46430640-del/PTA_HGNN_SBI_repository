@@ -1,0 +1,124 @@
+{
+  "status": "pass",
+  "status_rule": "The response sign for each headline effective coordinate must remain stable from the reference grid to the higher-resolution grid and match its physical reading.",
+  "reference_grid": {
+    "frequency_bins": 4,
+    "redshift_bins": 3,
+    "mass_bins": 4,
+    "sky_nside": 4,
+    "sky_pixels": 192,
+    "sky_scheme": "fallback_healpix_style"
+  },
+  "higher_resolution_grid": {
+    "frequency_bins": 8,
+    "redshift_bins": 6,
+    "mass_bins": 8,
+    "sky_nside": 8,
+    "sky_pixels": 768,
+    "sky_scheme": "fallback_healpix_style"
+  },
+  "rows": [
+    {
+      "target": "beta",
+      "metric": "high_frequency_fraction",
+      "reference_delta": -3.961349523446802,
+      "higher_resolution_delta": -3.6020499562141772,
+      "relative_delta_difference": 0.09070130396370464,
+      "passes_sign_stability": true
+    },
+    {
+      "target": "phi_eff",
+      "metric": "integrated_strain_power",
+      "reference_delta": 0.7020013239338012,
+      "higher_resolution_delta": 0.7110370321247985,
+      "relative_delta_difference": 0.012871354914779866,
+      "passes_sign_stability": true
+    },
+    {
+      "target": "m_eff",
+      "metric": "bright_source_dominance",
+      "reference_delta": 0.40475908751792156,
+      "higher_resolution_delta": 2.078401613901638,
+      "relative_delta_difference": 4.1349103157804015,
+      "passes_sign_stability": true
+    }
+  ],
+  "full_summary": {
+    "claim": "Forward-only grid-resolution check for the effective manifold response roles.",
+    "phi_eff_definition": "phi_eff = 0.707 * z(phi_star) -0.707 * z(beta)",
+    "reference_grid": {
+      "frequency_bins": 4,
+      "redshift_bins": 3,
+      "mass_bins": 4,
+      "sky_nside": 4,
+      "sky_pixels": 192,
+      "sky_scheme": "fallback_healpix_style"
+    },
+    "higher_resolution_grid": {
+      "frequency_bins": 8,
+      "redshift_bins": 6,
+      "mass_bins": 8,
+      "sky_nside": 8,
+      "sky_pixels": 768,
+      "sky_scheme": "fallback_healpix_style"
+    },
+    "comparisons": {
+      "beta": {
+        "metric": "high_frequency_fraction",
+        "physical_reading": "spectral / residence direction",
+        "expected_sign": -1.0,
+        "reference_endpoint_ratio": {
+          "low": 4.18953512544568,
+          "high": 0.2281856019988777,
+          "delta": -3.961349523446802
+        },
+        "higher_resolution_endpoint_ratio": {
+          "low": 3.8475256553342985,
+          "high": 0.24547569912012107,
+          "delta": -3.6020499562141772
+        },
+        "reference_sign": -1.0,
+        "higher_resolution_sign": -1.0,
+        "passes_sign_stability": true
+      },
+      "phi_eff": {
+        "metric": "integrated_strain_power",
+        "physical_reading": "compensated normalization-side direction",
+        "expected_sign": 1.0,
+        "reference_endpoint_ratio": {
+          "low": 0.6836426903465713,
+          "high": 1.3856440142803725,
+          "delta": 0.7020013239338012
+        },
+        "higher_resolution_endpoint_ratio": {
+          "low": 0.6788315087318966,
+          "high": 1.389868540856695,
+          "delta": 0.7110370321247985
+        },
+        "reference_sign": 1.0,
+        "higher_resolution_sign": 1.0,
+        "passes_sign_stability": true
+      },
+      "m_eff": {
+        "metric": "bright_source_dominance",
+        "physical_reading": "mass-loading / bright-source-dominance direction",
+        "expected_sign": 1.0,
+        "reference_endpoint_ratio": {
+          "low": 0.7721936384797176,
+          "high": 1.1769527259976391,
+          "delta": 0.40475908751792156
+        },
+        "higher_resolution_endpoint_ratio": {
+          "low": 0.43045787968882376,
+          "high": 2.5088594935904616,
+          "delta": 2.078401613901638
+        },
+        "reference_sign": 1.0,
+        "higher_resolution_sign": 1.0,
+        "passes_sign_stability": true
+      }
+    },
+    "passes_acceptance": true,
+    "acceptance_rule": "The response sign for each headline effective coordinate must remain stable from the reference grid to the higher-resolution grid and match its physical reading."
+  }
+}

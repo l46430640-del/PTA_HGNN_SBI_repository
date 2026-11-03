@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "rows": [
+    {
+      "m_eff_bin": "low",
+      "n": 85,
+      "median_second_moment": 1.4978664173282926e-32,
+      "median_fourth_moment": 4.825543875293482e-63,
+      "median_participation": 0.04693651841131973,
+      "median_m_eff": -1.2695774032544596
+    },
+    {
+      "m_eff_bin": "mid",
+      "n": 85,
+      "median_second_moment": 2.1834383587356263e-32,
+      "median_fourth_moment": 9.922868463680974e-63,
+      "median_participation": 0.053641614771607886,
+      "median_m_eff": 0.008078802388330232
+    },
+    {
+      "m_eff_bin": "high",
+      "n": 86,
+      "median_second_moment": 6.189347976315857e-32,
+      "median_fourth_moment": 5.987981225917732e-60,
+      "median_participation": 0.0006518012604769186,
+      "median_m_eff": 1.2287222595335292
+    }
+  ],
+  "high_to_mid_fourth_moment_ratio": 603.4526455565288,
+  "high_to_mid_participation_ratio": 0.012151037273059726
+}

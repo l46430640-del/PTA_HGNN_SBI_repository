@@ -1,0 +1,186 @@
+{
+  "reference_time_yr": 15.0,
+  "times_yr": [
+    15.0,
+    20.0,
+    25.0
+  ],
+  "information_gain_model": "posterior widths scale as sqrt(T_obs / 15 yr); this is a forecast diagnostic, not a retrained posterior",
+  "source_files": {
+    "reduced_results": "outputs/reduced_recovered_vs_truth_phi_eff_20260423/reduced_recovered_vs_truth_results.json",
+    "distinguishability": "outputs/recoverability_distinguishability_20260423/recoverability_distinguishability_results.json",
+    "raw_external_results": "outputs/sbi_4d_external_test_wsl_256_18432_supportfix_v1_bal_cdf0p25_z0p01/external_test_results.json"
+  },
+  "effective_width_trajectory": [
+    {
+      "name": "beta",
+      "display": "$\\beta$",
+      "baseline_median_width": 0.039705366214408636,
+      "width_by_time": {
+        "15yr": 0.039705366214408636,
+        "20yr": 0.03438585580824225,
+        "25yr": 0.030755644420694256
+      }
+    },
+    {
+      "name": "phi_eff",
+      "display": "$\\phi_{\\rm eff}$",
+      "baseline_median_width": 0.16053320864461462,
+      "width_by_time": {
+        "15yr": 0.16053320864461462,
+        "20yr": 0.1390258368372639,
+        "25yr": 0.1243484887187666
+      }
+    },
+    {
+      "name": "m_eff",
+      "display": "$m_{\\rm eff}$",
+      "baseline_median_width": 0.11879903177460135,
+      "width_by_time": {
+        "15yr": 0.11879903177460135,
+        "20yr": 0.1028829794617995,
+        "25yr": 0.09202133432171936
+      }
+    }
+  ],
+  "raw_reference_width_trajectory": [
+    {
+      "name": "raw_phi_star",
+      "display": "raw $\\phi_\\star$",
+      "baseline_median_normalized_width": 0.8546453747004985,
+      "width_by_time": {
+        "15yr": 0.8546453747004985,
+        "20yr": 0.7401446057175022,
+        "25yr": 0.6620054606256457
+      }
+    },
+    {
+      "name": "raw_beta",
+      "display": "raw $\\beta$",
+      "baseline_median_normalized_width": 0.06747091940297349,
+      "width_by_time": {
+        "15yr": 0.06747091940297349,
+        "20yr": 0.05843153021966744,
+        "25yr": 0.05226274944020384
+      }
+    },
+    {
+      "name": "raw_b_BH",
+      "display": "raw $b_{\\rm BH}$",
+      "baseline_median_normalized_width": 0.6988723368782492,
+      "width_by_time": {
+        "15yr": 0.6988723368782492,
+        "20yr": 0.6052411977387601,
+        "25yr": 0.5413441843709038
+      }
+    },
+    {
+      "name": "raw_logM",
+      "display": "raw $\\log_{10}M_{\\rm BH,max}$",
+      "baseline_median_normalized_width": 0.018574090567599212,
+      "width_by_time": {
+        "15yr": 0.018574090567599212,
+        "20yr": 0.016085634283733843,
+        "25yr": 0.014387428687852004
+      }
+    }
+  ],
+  "pairwise_distinguishability_trajectory": [
+    {
+      "pair": [
+        "beta",
+        "phi_eff"
+      ],
+      "display": "$\\beta$ - $\\phi_{\\rm eff}$",
+      "fractions_by_time": {
+        "15yr": {
+          "distinguishable": 0.078125,
+          "boundary": 0.33203125,
+          "mixed": 0.58984375,
+          "median_distinguishability": 0.8812540140180318,
+          "median_bias_radius": 0.15067238633551505
+        },
+        "20yr": {
+          "distinguishable": 0.16796875,
+          "boundary": 0.34375,
+          "mixed": 0.48828125,
+          "median_distinguishability": 1.0175844844354978,
+          "median_bias_radius": 0.13048611421537937
+        },
+        "25yr": {
+          "distinguishable": 0.265625,
+          "boundary": 0.33203125,
+          "mixed": 0.40234375,
+          "median_distinguishability": 1.1376940400234248,
+          "median_bias_radius": 0.11671032860215597
+        }
+      }
+    },
+    {
+      "pair": [
+        "beta",
+        "m_eff"
+      ],
+      "display": "$\\beta$ - $m_{\\rm eff}$",
+      "fractions_by_time": {
+        "15yr": {
+          "distinguishable": 0.28125,
+          "boundary": 0.41015625,
+          "mixed": 0.30859375,
+          "median_distinguishability": 1.1822544977063778,
+          "median_bias_radius": 0.10961981784922037
+        },
+        "20yr": {
+          "distinguishable": 0.3984375,
+          "boundary": 0.41015625,
+          "mixed": 0.19140625,
+          "median_distinguishability": 1.3651499050028457,
+          "median_bias_radius": 0.09493354701564768
+        },
+        "25yr": {
+          "distinguishable": 0.515625,
+          "boundary": 0.36328125,
+          "mixed": 0.12109375,
+          "median_distinguishability": 1.5262839935318717,
+          "median_bias_radius": 0.0849111457888642
+        }
+      }
+    },
+    {
+      "pair": [
+        "phi_eff",
+        "m_eff"
+      ],
+      "display": "$\\phi_{\\rm eff}$ - $m_{\\rm eff}$",
+      "fractions_by_time": {
+        "15yr": {
+          "distinguishable": 0.26171875,
+          "boundary": 0.23828125,
+          "mixed": 0.5,
+          "median_distinguishability": 1.0021242424186227,
+          "median_bias_radius": 0.1665885096445551
+        },
+        "20yr": {
+          "distinguishable": 0.35546875,
+          "boundary": 0.28125,
+          "mixed": 0.36328125,
+          "median_distinguishability": 1.1571534022436831,
+          "median_bias_radius": 0.14426988133077367
+        },
+        "25yr": {
+          "distinguishable": 0.4140625,
+          "boundary": 0.3046875,
+          "mixed": 0.28125,
+          "median_distinguishability": 1.2937368339060167,
+          "median_bias_radius": 0.1290389047045751
+        }
+      }
+    }
+  ],
+  "main_reading": "Under a transparent information-scaling forecast, the beta-m_eff plane remains the first and clearest effective plane to sharpen; normalization-side planes improve later and raw coordinates remain conditional.",
+  "anchor_numbers": {
+    "beta_m_eff_distinguishable_fraction_15yr": 0.28125,
+    "beta_m_eff_distinguishable_fraction_20yr": 0.3984375,
+    "beta_m_eff_distinguishable_fraction_25yr": 0.515625
+  }
+}
