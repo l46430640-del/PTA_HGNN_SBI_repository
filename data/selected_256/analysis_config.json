@@ -1,0 +1,87 @@
+{
+  "n": 256,
+  "draws": 2048,
+  "context": {
+    "beta_mean": 2.45700237779348,
+    "beta_std": 0.3730124951395407,
+    "phi_mean": 128.60323739555594,
+    "phi_std": 41.58776130035485,
+    "logm_mean": 0.012881732355552022,
+    "logm_std": 0.13596012494704254
+  },
+  "selected_weights": {
+    "phi": [
+      0.7071067811865476,
+      -0.7071067811865476
+    ],
+    "mass": [
+      0.152,
+      0.988
+    ]
+  },
+  "native_mass_weights": [
+    0.181,
+    0.983
+  ],
+  "native_phi_weights": [
+    0.7071067811865475,
+    -0.7071067811865475
+  ],
+  "same_ensemble_selection_and_assessment": true,
+  "models_retrained": false,
+  "selection": {
+    "phi_angles_deg": [
+      -89,
+      89,
+      1
+    ],
+    "phi_admissible_deg": [
+      -45,
+      -1
+    ],
+    "phi_source": "main",
+    "phi_rule": "original benchmark plus selection score",
+    "mass_angles_deg": [
+      0,
+      180,
+      0.25
+    ],
+    "mass_source": "raw",
+    "mass_rule": "minimum projected NMAE in reference-standardized plane",
+    "mass_rounding_decimals": 3,
+    "tie_rule": "first angle in ascending order",
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261104
+  },
+  "comparison_bootstrap": {
+    "draws": 20000,
+    "common_seed": 20260527,
+    "ablation_seed": 20260604,
+    "denominator": "fixed full-evaluation target SD",
+    "scope": "conditional on selected coordinates and fixed models"
+  },
+  "main_posterior_seed_base": 2026115000,
+  "comparison_posterior_seed_base": 2026118000,
+  "comparison_model_order": [
+    "common_raw3d",
+    "common_traditional3d",
+    "common_effective3d",
+    "ablation_full",
+    "ablation_no_explicit_frequency",
+    "ablation_no_bright_tail_fourth",
+    "ablation_no_foreground_background_split",
+    "ablation_no_angular_pair_conditioning",
+    "ablation_common_process_only"
+  ],
+  "rms_epochs": 491,
+  "background_power_factor": 0.06544984694978735,
+  "background_residual_factor": 0.2558316769866221,
+  "example_rows": [
+    191,
+    7,
+    89
+  ],
+  "baseline_days": 4000,
+  "mass_bootstrap_replicates": 10000,
+  "mass_bootstrap_seed": 20260524
+}
